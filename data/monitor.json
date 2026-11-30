@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T03:46:47Z",
+  "updated_at": "2026-11-30T04:18:04Z",
   "backfill": {
     "start": "2022-01",
-    "last_attempt": "2026-11-29T03:47:29Z",
+    "last_attempt": "2026-11-30T04:18:46Z",
     "total_windows": 295,
-    "completed_windows": 136,
+    "completed_windows": 144,
     "completed": [
       "2022-01/comments/motorola/body/Glance",
       "2022-01/comments/xiaomi/body/Glance",
@@ -15,8 +15,11 @@
       "2022-02/posts/androidapps/title/Unity Aura",
       "2022-02/posts/motorola/title/Glance",
       "2022-03/comments/motorola/body/Glance",
+      "2022-03/comments/xiaomi/body/Glance",
       "2022-03/posts/androidapps/title/Unity Aura",
       "2022-03/posts/motorola/title/Glance",
+      "2022-04/comments/motorola/body/Glance",
+      "2022-04/comments/xiaomi/body/Glance",
       "2022-04/posts/motorola/title/Glance",
       "2022-04/posts/xiaomi/title/Glance",
       "2022-05/comments/motorola/body/Glance",
@@ -39,11 +42,14 @@
       "2023-01/comments/motorola/body/Glance",
       "2023-01/comments/xiaomi/body/Glance",
       "2023-01/posts/androidapps/title/Unity Aura",
+      "2023-01/posts/motorola/title/Glance",
       "2023-01/posts/xiaomi/title/Glance",
       "2023-02/comments/motorola/body/Glance",
       "2023-02/comments/xiaomi/body/Glance",
       "2023-02/posts/androidapps/title/Unity Aura",
       "2023-02/posts/motorola/title/Glance",
+      "2023-03/comments/motorola/body/Glance",
+      "2023-03/comments/xiaomi/body/Glance",
       "2023-03/posts/androidapps/title/Unity Aura",
       "2023-05/comments/motorola/body/Glance",
       "2023-05/comments/xiaomi/body/Glance",
@@ -77,6 +83,7 @@
       "2024-01/comments/xiaomi/body/Glance",
       "2024-01/posts/xiaomi/title/Glance",
       "2024-02/comments/motorola/body/Glance",
+      "2024-03/comments/motorola/body/Glance",
       "2024-03/posts/androidapps/title/Unity Aura",
       "2024-03/posts/motorola/title/Glance",
       "2024-03/posts/xiaomi/title/Glance",
@@ -100,6 +107,7 @@
       "2025-01/posts/xiaomi/title/Glance",
       "2025-02/comments/motorola/body/Glance",
       "2025-02/comments/xiaomi/body/Glance",
+      "2025-03/comments/xiaomi/body/Glance",
       "2025-03/posts/androidapps/title/Unity Aura",
       "2025-03/posts/xiaomi/title/Glance",
       "2025-04/posts/androidapps/title/Unity Aura",
@@ -430,15 +438,11 @@
         "mode": "unfiltered"
       },
       "2022-01/posts/xiaomi/title/Glance": {
-        "after": 1641384229,
-        "mode": "unfiltered"
-      },
-      "2023-01/posts/motorola/title/Glance": {
-        "after": 1674591606,
+        "after": 1641655405,
         "mode": "unfiltered"
       },
       "2024-01/posts/motorola/title/Glance": {
-        "after": 1705691796,
+        "after": 1706571049,
         "mode": "unfiltered"
       },
       "2025-01/posts/androidapps/title/Unity Aura": {
@@ -446,11 +450,11 @@
         "mode": "unfiltered"
       },
       "2026-01/posts/xiaomi/title/Glance": {
-        "after": 1767549425,
+        "after": 1768100345,
         "mode": "unfiltered"
       },
       "2022-02/posts/xiaomi/title/Glance": {
-        "after": 1643837114,
+        "after": 1644182549,
         "mode": "unfiltered"
       },
       "2023-02/posts/xiaomi/title/Glance": {
@@ -468,6 +472,26 @@
       "2025-02/posts/androidapps/title/Unity Aura": {
         "after": 1738555542,
         "mode": "unfiltered"
+      },
+      "2023-03/posts/motorola/title/Glance": {
+        "after": 1678106171,
+        "mode": "unfiltered"
+      },
+      "2025-03/posts/motorola/title/Glance": {
+        "after": 1741019605,
+        "mode": "unfiltered"
+      },
+      "2026-03/posts/motorola/title/Glance": {
+        "after": 1772530887,
+        "mode": "unfiltered"
+      },
+      "2026-03/posts/xiaomi/title/Glance": {
+        "after": 1772713208,
+        "mode": "unfiltered"
+      },
+      "2023-04/posts/motorola/title/Glance": {
+        "after": 1680983488,
+        "mode": "unfiltered"
       }
     },
     "attempts": {
@@ -475,20 +499,8 @@
       "2025-01/comments/motorola/body/Glance": 2,
       "2024-02/comments/xiaomi/body/Glance": 2,
       "2022-03/posts/xiaomi/title/Glance": 2,
-      "2022-03/comments/xiaomi/body/Glance": 1,
-      "2023-03/posts/motorola/title/Glance": 1,
-      "2023-03/comments/motorola/body/Glance": 1,
-      "2023-03/comments/xiaomi/body/Glance": 1,
-      "2024-03/comments/motorola/body/Glance": 1,
-      "2024-03/comments/xiaomi/body/Glance": 1,
-      "2025-03/posts/motorola/title/Glance": 1,
-      "2025-03/comments/motorola/body/Glance": 1,
-      "2025-03/comments/xiaomi/body/Glance": 1,
-      "2026-03/posts/motorola/title/Glance": 1,
-      "2026-03/posts/xiaomi/title/Glance": 1,
-      "2022-04/comments/motorola/body/Glance": 1,
-      "2022-04/comments/xiaomi/body/Glance": 1,
-      "2023-04/posts/motorola/title/Glance": 1,
+      "2024-03/comments/xiaomi/body/Glance": 2,
+      "2025-03/comments/motorola/body/Glance": 2,
       "2023-04/comments/motorola/body/Glance": 1,
       "2023-04/posts/xiaomi/title/Glance": 1,
       "2023-04/comments/xiaomi/body/Glance": 1,
@@ -559,7 +571,8 @@
       "2022-06/posts/xiaomi/title/Glance": 1,
       "2024-12/comments/motorola/body/Glance": 1,
       "2024-12/comments/xiaomi/body/Glance": 1,
-      "2025-12/comments/motorola/body/Glance": 1
+      "2025-12/comments/motorola/body/Glance": 1,
+      "2025-01/posts/androidapps/title/Unity Aura": 1
     },
     "saturated": [
       "2022-01/posts/xiaomi/title/Glance",
@@ -575,9 +588,10 @@
       "2022-10/posts/motorola/title/Glance",
       "2022-11/posts/androidapps/title/Unity Aura",
       "2022-12/posts/androidapps/title/Unity Aura",
-      "2023-01/posts/motorola/title/Glance",
       "2023-02/posts/xiaomi/title/Glance",
+      "2023-03/posts/motorola/title/Glance",
       "2023-03/posts/xiaomi/title/Glance",
+      "2023-04/posts/motorola/title/Glance",
       "2023-07/posts/androidapps/title/Unity Aura",
       "2023-10/posts/motorola/title/Glance",
       "2023-11/posts/motorola/title/Glance",
@@ -611,6 +625,7 @@
       "2025-02/posts/androidapps/title/Unity Aura",
       "2025-02/posts/motorola/title/Glance",
       "2025-02/posts/xiaomi/title/Glance",
+      "2025-03/posts/motorola/title/Glance",
       "2025-04/posts/motorola/title/Glance",
       "2025-05/posts/xiaomi/title/Glance",
       "2025-06/posts/androidapps/title/Unity Aura",
@@ -630,6 +645,8 @@
       "2025-12/posts/xiaomi/title/Glance",
       "2026-01/posts/xiaomi/title/Glance",
       "2026-03/comments/motorola/body/Glance",
+      "2026-03/posts/motorola/title/Glance",
+      "2026-03/posts/xiaomi/title/Glance",
       "2026-04/posts/motorola/title/Glance",
       "2026-04/posts/xiaomi/title/Glance",
       "2026-05/posts/motorola/title/Glance",
@@ -648,13 +665,29 @@
       "2026-11/posts/xiaomi/title/Glance"
     ],
     "errors": [
-      "2024-02/comments/xiaomi/body/Glance: HTTP 422",
-      "2022-03/posts/xiaomi/title/Glance: HTTP 429",
-      "Arctic Shift rate limited, stopped this run"
+      "2025-01/posts/androidapps/title/Unity Aura: HTTP 422",
+      "2024-03/comments/xiaomi/body/Glance: HTTP 422",
+      "2025-03/comments/motorola/body/Glance: HTTP 422"
     ],
     "note": "Completed windows exhausted their available query pages. The archive may be incomplete; date pagination may miss same-second posts."
   },
   "items": [
+    {
+      "id": "bsky:at://did:plc:rppu2vmfd5w46wirmvjdi2x6/app.bsky.feed.post/3n3hkhba4kc2o",
+      "source": "Bluesky",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-11-29T15:39:48Z",
+      "first_seen": "2026-11-30T04:18:04Z",
+      "title": "I am going to take Smart Glance and put it in a quesadilla because then finally it will go to SOME use rather than just lagging my already decrepit brick of a phone. I mi…",
+      "excerpt": "I am going to take Smart Glance and put it in a quesadilla because then finally it will go to SOME use rather than just lagging my already decrepit brick of a phone. I miss half my damn phone calls bc the screen WONT LOAD THE PHONE MENU!!! BECAUSE FORCEFED AI AND ADS HAVE TO BE THE STAR!!!",
+      "url": "https://bsky.app/profile/did:plc:rppu2vmfd5w46wirmvjdi2x6/post/3n3hkhba4kc2o",
+      "sentiment": "negative",
+      "score": -0.595,
+      "topic": "その他",
+      "reason": "否定的な表現が見られます（VADER推定）",
+      "classifier": "v5-vader-rules"
+    },
     {
       "id": "reddit:c:19t8lxwwu0ji9",
       "source": "Reddit",
@@ -957,6 +990,24 @@
       "reason": "好意的な表現が見られます（VADER推定）",
       "classifier": "v5-vader-rules",
       "community": "r/Realme",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:p:1y2lhcp",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-11-22T09:37:22Z",
+      "first_seen": "2026-11-30T04:18:04Z",
+      "title": "Any solution to the adware on the Edge 2024 yet?",
+      "excerpt": "…y dad has one and I'm curious if a permanent fix has been found. The adware apps are Glance and some other app (or two?) I can't recall the name of. There's no setting in the apps to turn off the ads, no way to uninstall them, disabling them does nothing. I followed the directions to use Shizuku and Canta to be allowed…",
+      "url": "https://www.reddit.com/r/motorola/comments/1y2lhcp/",
+      "sentiment": "negative",
+      "score": -0.759,
+      "topic": "勝手に有効化",
+      "reason": "不満・問題を表す表現が見られます",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
       "via": "Arctic Shift"
     },
     {
@@ -6972,6 +7023,24 @@
       "via": "Arctic Shift"
     },
     {
+      "id": "reddit:c:i30f4su",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2022-04-01T17:55:34Z",
+      "first_seen": "2026-11-30T04:18:46Z",
+      "title": "go to about phone> storage>view app details> you can find glance here with uninstall option",
+      "excerpt": "go to about phone> storage>view app details> you can find glance here with uninstall option",
+      "url": "https://www.reddit.com/r/Xiaomi/comments/tsz4mw/_/i30f4su/",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "topic": "停止・削除",
+      "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules",
+      "community": "r/Xiaomi",
+      "via": "Arctic Shift"
+    },
+    {
       "id": "reddit:c:hxa4ikw",
       "source": "Reddit",
       "brand": "Glance",
@@ -7151,6 +7220,11 @@
     {
       "date": "2026-11-29",
       "new_reactions": 0,
+      "new_news": 0
+    },
+    {
+      "date": "2026-11-30",
+      "new_reactions": 2,
       "new_news": 0
     }
   ],
@@ -7506,6 +7580,16 @@
         "comments r/motorola: keyword timeout; recent-only fallback",
         "comments r/xiaomi: keyword timeout; recent-only fallback",
         "comments r/AndroidQuestions: keyword timeout; recent-only fallback"
+      ]
+    },
+    {
+      "at": "2026-11-30T04:18:04Z",
+      "sources_ok": 21,
+      "sources_total": 21,
+      "new": 2,
+      "errors": [
+        "posts r/xiaomi: keyword timeout; recent-only fallback",
+        "posts r/realme: keyword timeout; recent-only fallback"
       ]
     }
   ]
