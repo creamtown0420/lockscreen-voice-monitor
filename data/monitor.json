@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-30T04:18:04Z",
+  "updated_at": "2026-12-01T11:55:35Z",
   "backfill": {
     "start": "2022-01",
-    "last_attempt": "2026-11-30T04:18:46Z",
-    "total_windows": 295,
-    "completed_windows": 144,
+    "last_attempt": "2026-12-01T11:56:17Z",
+    "total_windows": 300,
+    "completed_windows": 152,
     "completed": [
       "2022-01/comments/motorola/body/Glance",
       "2022-01/comments/xiaomi/body/Glance",
@@ -51,6 +51,8 @@
       "2023-03/comments/motorola/body/Glance",
       "2023-03/comments/xiaomi/body/Glance",
       "2023-03/posts/androidapps/title/Unity Aura",
+      "2023-04/comments/motorola/body/Glance",
+      "2023-04/comments/xiaomi/body/Glance",
       "2023-05/comments/motorola/body/Glance",
       "2023-05/comments/xiaomi/body/Glance",
       "2023-05/posts/androidapps/title/Unity Aura",
@@ -81,6 +83,7 @@
       "2023-12/comments/xiaomi/body/Glance",
       "2024-01/comments/motorola/body/Glance",
       "2024-01/comments/xiaomi/body/Glance",
+      "2024-01/posts/motorola/title/Glance",
       "2024-01/posts/xiaomi/title/Glance",
       "2024-02/comments/motorola/body/Glance",
       "2024-03/comments/motorola/body/Glance",
@@ -111,6 +114,7 @@
       "2025-03/posts/androidapps/title/Unity Aura",
       "2025-03/posts/xiaomi/title/Glance",
       "2025-04/posts/androidapps/title/Unity Aura",
+      "2025-04/posts/xiaomi/title/Glance",
       "2025-05/comments/xiaomi/body/Glance",
       "2025-05/posts/motorola/title/Glance",
       "2025-07/comments/motorola/body/Glance",
@@ -150,7 +154,11 @@
       "2026-09/posts/motorola/title/Glance",
       "2026-10/comments/xiaomi/body/Glance",
       "2026-10/posts/xiaomi/title/Glance",
-      "2026-11/comments/motorola/body/Glance"
+      "2026-11/comments/motorola/body/Glance",
+      "2026-12/comments/xiaomi/body/Glance",
+      "2026-12/posts/androidapps/title/Unity Aura",
+      "2026-12/posts/motorola/title/Glance",
+      "2026-12/posts/xiaomi/title/Glance"
     ],
     "checkpoints": {
       "2024-01/posts/androidapps/title/Unity Aura": {
@@ -438,11 +446,7 @@
         "mode": "unfiltered"
       },
       "2022-01/posts/xiaomi/title/Glance": {
-        "after": 1641655405,
-        "mode": "unfiltered"
-      },
-      "2024-01/posts/motorola/title/Glance": {
-        "after": 1706571049,
+        "after": 1641902176,
         "mode": "unfiltered"
       },
       "2025-01/posts/androidapps/title/Unity Aura": {
@@ -450,7 +454,7 @@
         "mode": "unfiltered"
       },
       "2026-01/posts/xiaomi/title/Glance": {
-        "after": 1768100345,
+        "after": 1768722068,
         "mode": "unfiltered"
       },
       "2022-02/posts/xiaomi/title/Glance": {
@@ -458,11 +462,11 @@
         "mode": "unfiltered"
       },
       "2023-02/posts/xiaomi/title/Glance": {
-        "after": 1675364574,
+        "after": 1675690082,
         "mode": "unfiltered"
       },
       "2024-02/posts/xiaomi/title/Glance": {
-        "after": 1706871652,
+        "after": 1707138449,
         "mode": "unfiltered"
       },
       "2024-02/posts/androidapps/title/Unity Aura": {
@@ -492,6 +496,14 @@
       "2023-04/posts/motorola/title/Glance": {
         "after": 1680983488,
         "mode": "unfiltered"
+      },
+      "2023-04/posts/androidapps/title/Unity Aura": {
+        "after": 1680530260,
+        "mode": "unfiltered"
+      },
+      "2024-04/posts/xiaomi/title/Glance": {
+        "after": 1712052526,
+        "mode": "unfiltered"
       }
     },
     "attempts": {
@@ -501,17 +513,12 @@
       "2022-03/posts/xiaomi/title/Glance": 2,
       "2024-03/comments/xiaomi/body/Glance": 2,
       "2025-03/comments/motorola/body/Glance": 2,
-      "2023-04/comments/motorola/body/Glance": 1,
-      "2023-04/posts/xiaomi/title/Glance": 1,
-      "2023-04/comments/xiaomi/body/Glance": 1,
-      "2023-04/posts/androidapps/title/Unity Aura": 1,
-      "2024-04/posts/xiaomi/title/Glance": 1,
+      "2023-04/posts/xiaomi/title/Glance": 2,
       "2025-02/posts/motorola/title/Glance": 1,
       "2025-02/posts/xiaomi/title/Glance": 1,
-      "2024-04/comments/xiaomi/body/Glance": 1,
-      "2025-04/comments/motorola/body/Glance": 1,
-      "2025-04/posts/xiaomi/title/Glance": 1,
-      "2025-04/comments/xiaomi/body/Glance": 1,
+      "2024-04/comments/xiaomi/body/Glance": 2,
+      "2025-04/comments/motorola/body/Glance": 2,
+      "2025-04/comments/xiaomi/body/Glance": 2,
       "2026-04/comments/xiaomi/body/Glance": 1,
       "2024-01/posts/androidapps/title/Unity Aura": 1,
       "2024-02/posts/motorola/title/Glance": 1,
@@ -572,7 +579,9 @@
       "2024-12/comments/motorola/body/Glance": 1,
       "2024-12/comments/xiaomi/body/Glance": 1,
       "2025-12/comments/motorola/body/Glance": 1,
-      "2025-01/posts/androidapps/title/Unity Aura": 1
+      "2025-01/posts/androidapps/title/Unity Aura": 1,
+      "2022-02/posts/xiaomi/title/Glance": 1,
+      "2026-12/comments/motorola/body/Glance": 1
     },
     "saturated": [
       "2022-01/posts/xiaomi/title/Glance",
@@ -591,6 +600,7 @@
       "2023-02/posts/xiaomi/title/Glance",
       "2023-03/posts/motorola/title/Glance",
       "2023-03/posts/xiaomi/title/Glance",
+      "2023-04/posts/androidapps/title/Unity Aura",
       "2023-04/posts/motorola/title/Glance",
       "2023-07/posts/androidapps/title/Unity Aura",
       "2023-10/posts/motorola/title/Glance",
@@ -600,10 +610,10 @@
       "2023-12/posts/motorola/title/Glance",
       "2023-12/posts/xiaomi/title/Glance",
       "2024-01/posts/androidapps/title/Unity Aura",
-      "2024-01/posts/motorola/title/Glance",
       "2024-02/posts/androidapps/title/Unity Aura",
       "2024-02/posts/motorola/title/Glance",
       "2024-02/posts/xiaomi/title/Glance",
+      "2024-04/posts/xiaomi/title/Glance",
       "2024-05/posts/xiaomi/title/Glance",
       "2024-06/posts/androidapps/title/Unity Aura",
       "2024-06/posts/motorola/title/Glance",
@@ -665,9 +675,13 @@
       "2026-11/posts/xiaomi/title/Glance"
     ],
     "errors": [
-      "2025-01/posts/androidapps/title/Unity Aura: HTTP 422",
-      "2024-03/comments/xiaomi/body/Glance: HTTP 422",
-      "2025-03/comments/motorola/body/Glance: HTTP 422"
+      "2022-02/posts/xiaomi/title/Glance: HTTP 422",
+      "2026-12/comments/motorola/body/Glance: HTTP 422",
+      "2023-04/posts/xiaomi/title/Glance: HTTP 422",
+      "2024-04/comments/xiaomi/body/Glance: HTTP 422",
+      "2025-04/comments/motorola/body/Glance: HTTP 422",
+      "2025-04/comments/xiaomi/body/Glance: HTTP 429",
+      "Arctic Shift rate limited, stopped this run"
     ],
     "note": "Completed windows exhausted their available query pages. The archive may be incomplete; date pagination may miss same-second posts."
   },
@@ -990,24 +1004,6 @@
       "reason": "好意的な表現が見られます（VADER推定）",
       "classifier": "v5-vader-rules",
       "community": "r/Realme",
-      "via": "Arctic Shift"
-    },
-    {
-      "id": "reddit:p:1y2lhcp",
-      "source": "Reddit",
-      "brand": "Glance",
-      "kind": "reaction",
-      "published_at": "2026-11-22T09:37:22Z",
-      "first_seen": "2026-11-30T04:18:04Z",
-      "title": "Any solution to the adware on the Edge 2024 yet?",
-      "excerpt": "…y dad has one and I'm curious if a permanent fix has been found. The adware apps are Glance and some other app (or two?) I can't recall the name of. There's no setting in the apps to turn off the ads, no way to uninstall them, disabling them does nothing. I followed the directions to use Shizuku and Canta to be allowed…",
-      "url": "https://www.reddit.com/r/motorola/comments/1y2lhcp/",
-      "sentiment": "negative",
-      "score": -0.759,
-      "topic": "勝手に有効化",
-      "reason": "不満・問題を表す表現が見られます",
-      "classifier": "v5-vader-rules",
-      "community": "r/motorola",
       "via": "Arctic Shift"
     },
     {
@@ -7226,6 +7222,11 @@
       "date": "2026-11-30",
       "new_reactions": 2,
       "new_news": 0
+    },
+    {
+      "date": "2026-12-01",
+      "new_reactions": 0,
+      "new_news": 0
     }
   ],
   "runs": [
@@ -7590,6 +7591,18 @@
       "errors": [
         "posts r/xiaomi: keyword timeout; recent-only fallback",
         "posts r/realme: keyword timeout; recent-only fallback"
+      ]
+    },
+    {
+      "at": "2026-12-01T11:55:35Z",
+      "sources_ok": 20,
+      "sources_total": 21,
+      "new": 0,
+      "errors": [
+        "posts r/motorola: keyword timeout; recent-only fallback",
+        "posts r/xiaomi: keyword timeout; recent-only fallback",
+        "comments r/motorola: keyword timeout; recent-only fallback",
+        "Reddit comments r/AndroidQuestions: HTTP 422"
       ]
     }
   ]
