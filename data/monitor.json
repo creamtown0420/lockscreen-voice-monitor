@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T10:02:34Z",
+  "updated_at": "2026-12-14T10:50:54Z",
   "backfill": {
     "start": "2022-01",
-    "last_attempt": "2026-12-13T10:03:24Z",
+    "last_attempt": "2026-12-14T10:51:52Z",
     "total_windows": 300,
     "completed_windows": 200,
     "completed": [
@@ -302,7 +302,7 @@
         "mode": "unfiltered"
       },
       "2026-07/posts/motorola/title/Glance": {
-        "after": 1784595553,
+        "after": 1785072029,
         "mode": "unfiltered"
       },
       "2026-07/posts/xiaomi/title/Glance": {
@@ -322,7 +322,7 @@
         "mode": "keyword"
       },
       "2025-08/posts/androidapps/title/Unity Aura": {
-        "after": 1754799723,
+        "after": 1755115531,
         "mode": "unfiltered"
       },
       "2026-08/posts/motorola/title/Glance": {
@@ -390,11 +390,11 @@
         "mode": "unfiltered"
       },
       "2026-10/posts/androidapps/title/Unity Aura": {
-        "after": 1791126027,
+        "after": 1791719565,
         "mode": "unfiltered"
       },
       "2022-11/posts/androidapps/title/Unity Aura": {
-        "after": 1667424922,
+        "after": 1667849731,
         "mode": "unfiltered"
       },
       "2023-11/posts/motorola/title/Glance": {
@@ -406,7 +406,7 @@
         "mode": "unfiltered"
       },
       "2024-11/posts/motorola/title/Glance": {
-        "after": 1730666984,
+        "after": 1731224295,
         "mode": "unfiltered"
       },
       "2024-11/posts/xiaomi/title/Glance": {
@@ -550,7 +550,7 @@
         "mode": "unfiltered"
       },
       "2022-11/posts/xiaomi/title/Glance": {
-        "after": 1667398167,
+        "after": 1667676945,
         "mode": "unfiltered"
       },
       "2022-12/posts/motorola/title/Glance": {
@@ -579,10 +579,10 @@
       }
     },
     "attempts": {
-      "2024-03/comments/xiaomi/body/Glance": 9,
+      "2024-03/comments/xiaomi/body/Glance": 10,
       "2025-02/posts/motorola/title/Glance": 1,
       "2025-02/posts/xiaomi/title/Glance": 1,
-      "2024-04/comments/xiaomi/body/Glance": 9,
+      "2024-04/comments/xiaomi/body/Glance": 10,
       "2024-01/posts/androidapps/title/Unity Aura": 1,
       "2024-02/posts/motorola/title/Glance": 1,
       "2026-03/comments/motorola/body/Glance": 1,
@@ -591,13 +591,13 @@
       "2026-04/posts/motorola/title/Glance": 1,
       "2026-04/posts/xiaomi/title/Glance": 1,
       "2022-04/posts/androidapps/title/Unity Aura": 1,
-      "2024-09/comments/motorola/body/Glance": 9,
+      "2024-09/comments/motorola/body/Glance": 10,
       "2022-05/posts/xiaomi/title/Glance": 1,
       "2024-05/posts/xiaomi/title/Glance": 1,
       "2025-05/posts/xiaomi/title/Glance": 1,
-      "2024-11/comments/motorola/body/Glance": 9,
+      "2024-11/comments/motorola/body/Glance": 10,
       "2022-06/posts/xiaomi/title/Glance": 1,
-      "2024-12/comments/xiaomi/body/Glance": 9,
+      "2024-12/comments/xiaomi/body/Glance": 10,
       "2025-01/posts/androidapps/title/Unity Aura": 1,
       "2022-02/posts/xiaomi/title/Glance": 1,
       "2026-01/posts/xiaomi/title/Glance": 1,
@@ -646,7 +646,16 @@
       "2024-10/posts/motorola/title/Glance": 1,
       "2024-10/posts/xiaomi/title/Glance": 1,
       "2024-10/posts/androidapps/title/Unity Aura": 1,
-      "2025-10/comments/motorola/body/Glance": 1
+      "2025-10/comments/motorola/body/Glance": 1,
+      "2024-09/posts/androidapps/title/Unity Aura": 1,
+      "2025-10/posts/xiaomi/title/Glance": 1,
+      "2025-10/posts/androidapps/title/Unity Aura": 1,
+      "2026-10/posts/motorola/title/Glance": 1,
+      "2026-10/comments/motorola/body/Glance": 1,
+      "2022-11/posts/motorola/title/Glance": 1,
+      "2023-11/posts/motorola/title/Glance": 1,
+      "2023-11/posts/xiaomi/title/Glance": 1,
+      "2024-11/posts/xiaomi/title/Glance": 1
     },
     "saturated": [
       "2022-01/posts/xiaomi/title/Glance",
@@ -746,25 +755,42 @@
       "2026-11/posts/xiaomi/title/Glance"
     ],
     "errors": [
-      "2026-08/comments/motorola/body/Glance: HTTP 422",
-      "2025-09/posts/androidapps/title/Unity Aura: HTTP 422",
+      "2024-09/posts/androidapps/title/Unity Aura: HTTP 422",
+      "2025-10/posts/xiaomi/title/Glance: HTTP 422",
+      "2025-10/posts/androidapps/title/Unity Aura: HTTP 422",
+      "2026-10/posts/motorola/title/Glance: HTTP 422",
       "2024-03/comments/xiaomi/body/Glance: HTTP 422",
       "2024-04/comments/xiaomi/body/Glance: HTTP 422",
       "2024-09/comments/motorola/body/Glance: HTTP 422",
       "2024-11/comments/motorola/body/Glance: HTTP 422",
       "2024-12/comments/xiaomi/body/Glance: HTTP 422",
-      "2026-09/posts/xiaomi/title/Glance: HTTP 422",
-      "2022-10/posts/motorola/title/Glance: HTTP 422",
-      "2022-10/posts/androidapps/title/Unity Aura: HTTP 422",
-      "2023-10/posts/motorola/title/Glance: HTTP 422",
-      "2024-10/posts/motorola/title/Glance: HTTP 422",
-      "2024-10/posts/xiaomi/title/Glance: HTTP 422",
-      "2024-10/posts/androidapps/title/Unity Aura: HTTP 422",
-      "2025-10/comments/motorola/body/Glance: HTTP 422"
+      "2026-10/comments/motorola/body/Glance: HTTP 422",
+      "2022-11/posts/motorola/title/Glance: HTTP 422",
+      "2023-11/posts/motorola/title/Glance: HTTP 422",
+      "2023-11/posts/xiaomi/title/Glance: HTTP 422",
+      "2024-11/posts/xiaomi/title/Glance: HTTP 422"
     ],
     "note": "Completed windows exhausted their available query pages. The archive may be incomplete; date pagination may miss same-second posts."
   },
   "items": [
+    {
+      "id": "reddit:p:1yjhgdu",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-13T00:04:10Z",
+      "first_seen": "2026-12-14T10:50:54Z",
+      "title": "Glance",
+      "excerpt": "How in the world do I just flat out delete it. No matter what I do it keeps screwing with my lock screen even after deleting my account, disabling the ai lock screens MULTIPLE times,and I'm so tired of the news junk. I normally love Motorola but this one thing might genuinely annoy me into getting a different phone.",
+      "url": "https://www.reddit.com/r/motorola/comments/1yjhgdu/",
+      "sentiment": "neutral",
+      "score": -0.732,
+      "topic": "その他",
+      "reason": "肯定的な表現が対象サービスへの評価とは確認できません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
     {
       "id": "bsky:at://did:plc:d7urvrl6odk32fild627gn55/app.bsky.feed.post/3n4gcdioeic2i",
       "source": "Bluesky",
@@ -3691,24 +3717,6 @@
       "score": -0.78,
       "topic": "勝手に有効化",
       "reason": "否定的な表現が見られます（VADER推定）",
-      "classifier": "v5-vader-rules",
-      "community": "r/motorola",
-      "via": "Arctic Shift"
-    },
-    {
-      "id": "reddit:c:pcoz2kd",
-      "source": "Reddit",
-      "brand": "Glance",
-      "kind": "reaction",
-      "published_at": "2026-09-29T00:38:04Z",
-      "first_seen": "2026-12-13T10:03:24Z",
-      "title": "Thank you for your reply. I'm not entirely sure what the glance or peek display screens are supposed to look like, but is just the time, date, and weather. I haven't inst…",
-      "excerpt": "Thank you for your reply. I'm not entirely sure what the glance or peek display screens are supposed to look like, but is just the time, date, and weather. I haven't installed any apps recently. However, right before this started happening, I tried to open google chat in my browser. It opened the google chat app on my …",
-      "url": "https://www.reddit.com/r/motorola/comments/1wrwkkg/_/pcoz2kd/",
-      "sentiment": "neutral",
-      "score": 0.45,
-      "topic": "その他",
-      "reason": "明確な肯定・否定が見られません",
       "classifier": "v5-vader-rules",
       "community": "r/motorola",
       "via": "Arctic Shift"
@@ -15414,6 +15422,24 @@
       "via": "Arctic Shift"
     },
     {
+      "id": "reddit:p:1gjsyac",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2024-11-04T23:44:19Z",
+      "first_seen": "2026-12-14T10:51:52Z",
+      "title": "How do you completely remove glance? (2023 G Stylus 5g)",
+      "excerpt": "…pp restrictions by using Glace instead. Obviously, I'd like to stop this. I can turn Glance off and remove it from the lock screen. However, there no way for me to block it from being simply turned back on and readded to the lock screen. I can't uninstall it since it's a forced app. It does not appear in Google Family …",
+      "url": "https://www.reddit.com/r/motorola/comments/1gjsyac/",
+      "sentiment": "negative",
+      "score": -0.912,
+      "topic": "勝手に有効化",
+      "reason": "不満・問題を表す表現が見られます",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
       "id": "reddit:c:ls4vs8l",
       "source": "Reddit",
       "brand": "Glance",
@@ -16150,6 +16176,11 @@
       "date": "2026-12-13",
       "new_reactions": 0,
       "new_news": 0
+    },
+    {
+      "date": "2026-12-14",
+      "new_reactions": 1,
+      "new_news": 0
     }
   ],
   "runs": [
@@ -16671,6 +16702,22 @@
       "new": 0,
       "errors": [
         "Reddit posts r/motorola: HTTP 422",
+        "Reddit comments r/motorola: HTTP 422",
+        "Reddit comments r/xiaomi: HTTP 422",
+        "Reddit comments r/realme: HTTP 422",
+        "Reddit comments r/AndroidQuestions: HTTP 422",
+        "Reddit comments r/androidapps: HTTP 422"
+      ]
+    },
+    {
+      "at": "2026-12-14T10:50:54Z",
+      "sources_ok": 14,
+      "sources_total": 21,
+      "new": 1,
+      "errors": [
+        "posts r/motorola: keyword timeout; recent-only fallback",
+        "Reddit posts r/xiaomi: HTTP 422",
+        "Reddit posts r/realme: HTTP 422",
         "Reddit comments r/motorola: HTTP 422",
         "Reddit comments r/xiaomi: HTTP 422",
         "Reddit comments r/realme: HTTP 422",
