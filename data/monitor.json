@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T03:18:46Z",
+  "updated_at": "2026-12-18T02:28:35Z",
   "backfill": {
     "start": "2022-01",
-    "last_attempt": "2026-12-17T03:19:50Z",
+    "last_attempt": "2026-12-18T02:29:27Z",
     "total_windows": 300,
-    "completed_windows": 202,
+    "completed_windows": 204,
     "completed": [
       "2022-01/comments/motorola/body/Glance",
       "2022-01/comments/xiaomi/body/Glance",
@@ -109,6 +109,7 @@
       "2024-03/posts/motorola/title/Glance",
       "2024-03/posts/xiaomi/title/Glance",
       "2024-04/comments/motorola/body/Glance",
+      "2024-04/comments/xiaomi/body/Glance",
       "2024-04/posts/androidapps/title/Unity Aura",
       "2024-04/posts/motorola/title/Glance",
       "2024-05/comments/motorola/body/Glance",
@@ -125,6 +126,7 @@
       "2024-08/comments/xiaomi/body/Glance",
       "2024-08/posts/motorola/title/Glance",
       "2024-08/posts/xiaomi/title/Glance",
+      "2024-09/comments/motorola/body/Glance",
       "2024-09/comments/xiaomi/body/Glance",
       "2024-09/posts/motorola/title/Glance",
       "2024-09/posts/xiaomi/title/Glance",
@@ -232,7 +234,7 @@
         "mode": "unfiltered"
       },
       "2023-03/posts/xiaomi/title/Glance": {
-        "after": 1678455733,
+        "after": 1678811385,
         "mode": "unfiltered"
       },
       "2022-05/posts/xiaomi/title/Glance": {
@@ -320,7 +322,7 @@
         "mode": "keyword"
       },
       "2025-08/posts/androidapps/title/Unity Aura": {
-        "after": 1756067140,
+        "after": 1756353983,
         "mode": "unfiltered"
       },
       "2026-08/posts/motorola/title/Glance": {
@@ -456,7 +458,7 @@
         "mode": "unfiltered"
       },
       "2024-12/posts/xiaomi/title/Glance": {
-        "after": 1733637285,
+        "after": 1733933831,
         "mode": "unfiltered"
       },
       "2024-12/posts/androidapps/title/Unity Aura": {
@@ -488,31 +490,31 @@
         "mode": "unfiltered"
       },
       "2023-02/posts/xiaomi/title/Glance": {
-        "after": 1676287301,
+        "after": 1676631083,
         "mode": "unfiltered"
       },
       "2024-02/posts/xiaomi/title/Glance": {
-        "after": 1707713225,
+        "after": 1708015561,
         "mode": "unfiltered"
       },
       "2024-02/posts/androidapps/title/Unity Aura": {
-        "after": 1707271734,
+        "after": 1707640234,
         "mode": "unfiltered"
       },
       "2025-02/posts/androidapps/title/Unity Aura": {
-        "after": 1738555542,
+        "after": 1738856108,
         "mode": "unfiltered"
       },
       "2025-03/posts/motorola/title/Glance": {
-        "after": 1741019605,
+        "after": 1741531994,
         "mode": "unfiltered"
       },
       "2026-03/posts/motorola/title/Glance": {
-        "after": 1772530887,
+        "after": 1772913245,
         "mode": "unfiltered"
       },
       "2026-03/posts/xiaomi/title/Glance": {
-        "after": 1772713208,
+        "after": 1773444459,
         "mode": "unfiltered"
       },
       "2023-04/posts/androidapps/title/Unity Aura": {
@@ -552,7 +554,7 @@
         "mode": "unfiltered"
       },
       "2022-03/posts/xiaomi/title/Glance": {
-        "after": 1646474932,
+        "after": 1646676622,
         "mode": "unfiltered"
       },
       "2023-04/posts/xiaomi/title/Glance": {
@@ -570,40 +572,40 @@
       "2025-10/comments/motorola/body/Glance": {
         "after": 1760779554,
         "mode": "keyword"
+      },
+      "2025-02/posts/motorola/title/Glance": {
+        "after": 1738604071,
+        "mode": "unfiltered"
+      },
+      "2025-02/posts/xiaomi/title/Glance": {
+        "after": 1738522123,
+        "mode": "unfiltered"
+      },
+      "2026-03/comments/motorola/body/Glance": {
+        "after": 1774831978,
+        "mode": "keyword"
       }
     },
     "attempts": {
-      "2024-03/comments/xiaomi/body/Glance": 13,
-      "2025-02/posts/motorola/title/Glance": 1,
-      "2025-02/posts/xiaomi/title/Glance": 1,
-      "2024-04/comments/xiaomi/body/Glance": 13,
+      "2024-03/comments/xiaomi/body/Glance": 14,
       "2024-01/posts/androidapps/title/Unity Aura": 2,
       "2024-02/posts/motorola/title/Glance": 2,
-      "2026-03/comments/motorola/body/Glance": 1,
-      "2023-03/posts/xiaomi/title/Glance": 1,
       "2025-04/posts/motorola/title/Glance": 1,
       "2026-04/posts/motorola/title/Glance": 1,
       "2026-04/posts/xiaomi/title/Glance": 1,
       "2022-04/posts/androidapps/title/Unity Aura": 1,
-      "2024-09/comments/motorola/body/Glance": 13,
       "2022-05/posts/xiaomi/title/Glance": 1,
       "2024-05/posts/xiaomi/title/Glance": 1,
       "2025-05/posts/xiaomi/title/Glance": 1,
-      "2024-11/comments/motorola/body/Glance": 13,
+      "2024-11/comments/motorola/body/Glance": 14,
       "2022-06/posts/xiaomi/title/Glance": 1,
-      "2024-12/comments/xiaomi/body/Glance": 13,
+      "2024-12/comments/xiaomi/body/Glance": 14,
       "2025-01/posts/androidapps/title/Unity Aura": 2,
       "2026-01/posts/xiaomi/title/Glance": 2,
-      "2025-02/posts/androidapps/title/Unity Aura": 1,
       "2022-01/posts/xiaomi/title/Glance": 2,
-      "2024-02/posts/androidapps/title/Unity Aura": 1,
-      "2025-03/posts/motorola/title/Glance": 1,
-      "2026-03/posts/motorola/title/Glance": 1,
-      "2026-03/posts/xiaomi/title/Glance": 1,
       "2023-04/posts/androidapps/title/Unity Aura": 1,
       "2024-04/posts/xiaomi/title/Glance": 1,
       "2025-05/posts/androidapps/title/Unity Aura": 1,
-      "2022-03/posts/xiaomi/title/Glance": 1,
       "2026-05/comments/motorola/body/Glance": 1,
       "2024-06/posts/androidapps/title/Unity Aura": 1,
       "2023-04/posts/xiaomi/title/Glance": 1,
@@ -665,7 +667,8 @@
       "2025-11/posts/xiaomi/title/Glance": 1,
       "2025-11/posts/androidapps/title/Unity Aura": 1,
       "2024-12/posts/androidapps/title/Unity Aura": 1,
-      "2025-12/posts/xiaomi/title/Glance": 1
+      "2025-12/posts/xiaomi/title/Glance": 1,
+      "2022-02/posts/xiaomi/title/Glance": 1
     },
     "saturated": [
       "2022-01/posts/xiaomi/title/Glance",
@@ -763,24 +766,66 @@
       "2026-11/posts/xiaomi/title/Glance"
     ],
     "errors": [
-      "2025-11/posts/xiaomi/title/Glance: HTTP 422",
-      "2025-11/posts/androidapps/title/Unity Aura: HTTP 422",
-      "2024-12/posts/androidapps/title/Unity Aura: HTTP 422",
+      "2022-02/posts/xiaomi/title/Glance: HTTP 422",
       "2024-03/comments/xiaomi/body/Glance: HTTP 422",
-      "2024-04/comments/xiaomi/body/Glance: HTTP 422",
-      "2024-09/comments/motorola/body/Glance: HTTP 422",
       "2024-11/comments/motorola/body/Glance: HTTP 422",
-      "2024-12/comments/xiaomi/body/Glance: HTTP 422",
-      "2025-12/posts/xiaomi/title/Glance: HTTP 422",
-      "2022-01/posts/xiaomi/title/Glance: HTTP 422",
-      "2024-01/posts/androidapps/title/Unity Aura: HTTP 422",
-      "2025-01/posts/androidapps/title/Unity Aura: HTTP 422",
-      "2026-01/posts/xiaomi/title/Glance: HTTP 422",
-      "2024-02/posts/motorola/title/Glance: HTTP 422"
+      "2024-12/comments/xiaomi/body/Glance: HTTP 422"
     ],
     "note": "Completed windows exhausted their available query pages. The archive may be incomplete; date pagination may miss same-second posts."
   },
   "items": [
+    {
+      "id": "bsky:at://did:plc:alaucdrnrnzlrrrh6evh2etw/app.bsky.feed.post/3n4vw7auxqs26",
+      "source": "Bluesky",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-18T02:12:32Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "Dogfooding our Mac + iPhone Lock Screen + Watch workflow across real commutes all week: plan calmly on a 1-line Mac desk view, then glance offline at train seats & check …",
+      "excerpt": "Dogfooding our Mac + iPhone Lock Screen + Watch workflow across real commutes all week: plan calmly on a 1-line Mac desk view, then glance offline at train seats & check off parcel locker codes right on the Lock Screen without unlocking. #apple #indiedev",
+      "url": "https://bsky.app/profile/did:plc:alaucdrnrnzlrrrh6evh2etw/post/3n4vw7auxqs26",
+      "sentiment": "neutral",
+      "score": 0.202,
+      "topic": "その他",
+      "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules"
+    },
+    {
+      "id": "reddit:c:19u6kqgcx90sg",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-15T23:25:33Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "OMG it's fantastic! The screen is the clearest and brightest I have ever seen. I am a heavy power user, at least 300 apps and this has no lag! I installed Vivaldi and ext…",
+      "excerpt": "… videos in the browser PIP while I'm doing work. There are so many new OS features as well. Disable Glance app immediately and I disabled Gemini as well. I bought mine on Amazon. At Motorola, you can only buy the 2025 with a smart watch. And it is way more expensive than the $50 watch warrants. So I got mine on Amazon.",
+      "url": "https://www.reddit.com/r/AndroidQuestions/comments/1ylkrtn/_/19u6kqgcx90sg/",
+      "sentiment": "neutral",
+      "score": 0.96,
+      "topic": "停止・削除",
+      "reason": "肯定的な表現が対象サービスへの評価とは確認できません",
+      "classifier": "v5-vader-rules",
+      "community": "r/AndroidQuestions",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:c:19u52vox95pup",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-15T03:18:07Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "Se here...I got 3 unlocked moto phones and they all have glance. I disabled it in lockscreen settings problem solved. Eventually installes canta+shizuku to permanently de…",
+      "excerpt": "Se here...I got 3 unlocked moto phones and they all have glance. I disabled it in lockscreen settings problem solved. Eventually installes canta+shizuku to permanently delete it from my phones .",
+      "url": "https://www.reddit.com/r/motorola/comments/1yk3lp2/_/19u52vox95pup/",
+      "sentiment": "neutral",
+      "score": -0.153,
+      "topic": "その他",
+      "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
     {
       "id": "bsky:at://did:plc:qub25sxhcykwox2j4wvnlznm/app.bsky.feed.post/3n4oaqtrhu22o",
       "source": "Bluesky",
@@ -796,6 +841,78 @@
       "topic": "その他",
       "reason": "明確な肯定・否定が見られません",
       "classifier": "v5-vader-rules"
+    },
+    {
+      "id": "reddit:c:19u3z49z7gheq",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-14T12:26:40Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "It's a Motorola issue. I bought mine direct from moto, unlocked, and it has glance as well.",
+      "excerpt": "It's a Motorola issue. I bought mine direct from moto, unlocked, and it has glance as well.",
+      "url": "https://www.reddit.com/r/motorola/comments/1yk3lp2/_/19u3z49z7gheq/",
+      "sentiment": "neutral",
+      "score": 0.273,
+      "topic": "その他",
+      "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:c:19u3dlmwd2k2s",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-14T04:24:14Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "They are putting glance and other AI partnerships to monetize. Bye bye stock Android...it's a shame",
+      "excerpt": "They are putting glance and other AI partnerships to monetize. Bye bye stock Android...it's a shame",
+      "url": "https://www.reddit.com/r/motorola/comments/1yk3lp2/_/19u3dlmwd2k2s/",
+      "sentiment": "negative",
+      "score": -0.477,
+      "topic": "その他",
+      "reason": "否定的な表現が見られます（VADER推定）",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:c:19u2t4j2gants",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-13T20:45:10Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "I'll never buy another Motorola because of that shitty glance app they have embedded.",
+      "excerpt": "I'll never buy another Motorola because of that shitty glance app they have embedded.",
+      "url": "https://www.reddit.com/r/motorola/comments/1yk3lp2/_/19u2t4j2gants/",
+      "sentiment": "negative",
+      "score": -0.557,
+      "topic": "その他",
+      "reason": "否定的な表現が見られます（VADER推定）",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:c:19u1s8d4tg11h",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-13T06:58:01Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "You can disable Glance from the apps settings page. But it gets auto enabled on every restart. Use Shizuku and Canta to debloat. There are plenty of explainer videos on Y…",
+      "excerpt": "You can disable Glance from the apps settings page. But it gets auto enabled on every restart. Use Shizuku and Canta to debloat. There are plenty of explainer videos on YouTube",
+      "url": "https://www.reddit.com/r/motorola/comments/1yguydt/_/19u1s8d4tg11h/",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "topic": "停止・削除",
+      "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
     },
     {
       "id": "reddit:p:1yjhgdu",
@@ -816,6 +933,132 @@
       "via": "Arctic Shift"
     },
     {
+      "id": "reddit:c:19u0rtz49eo5g",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-12T17:21:56Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "disable glance",
+      "excerpt": "disable glance",
+      "url": "https://www.reddit.com/r/motorola/comments/1yj3r4x/_/19u0rtz49eo5g/",
+      "sentiment": "unclear",
+      "score": 0.0,
+      "topic": "停止・削除",
+      "reason": "感情を判断する言葉が不足しています",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:c:19u0our4ta1dw",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-12T16:15:09Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "Glance has been long disabled and force stopped on my phone, but this is different and there's not \"Smart Lock screen\" setting that I can find",
+      "excerpt": "Glance has been long disabled and force stopped on my phone, but this is different and there's not \"Smart Lock screen\" setting that I can find",
+      "url": "https://www.reddit.com/r/motorola/comments/1yj6w2f/_/19u0our4ta1dw/",
+      "sentiment": "negative",
+      "score": -0.517,
+      "topic": "勝手に有効化",
+      "reason": "否定的な表現が見られます（VADER推定）",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:c:19u0od33w0ww2",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-12T16:04:09Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "This is due to the recent \"Smart Lock Screen\" setting.. find it in settings and disable it.. disable and force stop Glance as well This should fix it most of the times",
+      "excerpt": "This is due to the recent \"Smart Lock Screen\" setting.. find it in settings and disable it.. disable and force stop Glance as well This should fix it most of the times",
+      "url": "https://www.reddit.com/r/motorola/comments/1yj6w2f/_/19u0od33w0ww2/",
+      "sentiment": "neutral",
+      "score": 0.382,
+      "topic": "勝手に有効化",
+      "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:c:19tzsq6qy37wg",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-12T04:14:52Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "It's called glance. Go into your apps and completely disable it",
+      "excerpt": "It's called glance. Go into your apps and completely disable it",
+      "url": "https://www.reddit.com/r/motorola/comments/1yhxlte/_/19tzsq6qy37wg/",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "topic": "停止・削除",
+      "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:c:19tzl5e3zwgf6",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-12T01:24:58Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "Sorry, may I ask for more details? Glance is the absolute worst and I can not believe it's not something you can just delete. When I get my tax return, I'm getting a new …",
+      "excerpt": "Sorry, may I ask for more details? Glance is the absolute worst and I can not believe it's not something you can just delete. When I get my tax return, I'm getting a new phone and never getting a Motorola or whatever ever again. It is the worst.",
+      "url": "https://www.reddit.com/r/motorola/comments/1ygy3gf/_/19tzl5e3zwgf6/",
+      "sentiment": "negative",
+      "score": -0.859,
+      "topic": "その他",
+      "reason": "不満・問題を表す表現が見られます",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:c:19tzkl1rad0kl",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-12T01:12:18Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "I used Shizuku and Canta to get the right access and uninstall Glance completely.",
+      "excerpt": "I used Shizuku and Canta to get the right access and uninstall Glance completely.",
+      "url": "https://www.reddit.com/r/motorola/comments/1ygy3gf/_/19tzkl1rad0kl/",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "topic": "停止・削除",
+      "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:c:19tze53tdqgci",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-11T22:47:51Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "I go to Google play and uninstall Glance when it comes back. Every time the phone updates, it nags for a reboot, it reboots itself if you ignore it... Glance gets install…",
+      "excerpt": "I go to Google play and uninstall Glance when it comes back. Every time the phone updates, it nags for a reboot, it reboots itself if you ignore it... Glance gets installed again. So intrusive, and annoying!",
+      "url": "https://www.reddit.com/r/motorola/comments/1yguydt/_/19tze53tdqgci/",
+      "sentiment": "negative",
+      "score": -0.666,
+      "topic": "停止・削除",
+      "reason": "不満・問題を表す表現が見られます",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
       "id": "bsky:at://did:plc:d7urvrl6odk32fild627gn55/app.bsky.feed.post/3n4gcdioeic2i",
       "source": "Bluesky",
       "brand": "Glance",
@@ -830,6 +1073,24 @@
       "topic": "その他",
       "reason": "明確な肯定・否定が見られません",
       "classifier": "v5-vader-rules"
+    },
+    {
+      "id": "reddit:p:1yihmqg",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-11T17:45:32Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "Fix the clock face",
+      "excerpt": "I don't want it like this. I want the big clock face like before. And yes the glance app is disabled. That's not working anymore.",
+      "url": "https://www.reddit.com/r/motorola/comments/1yihmqg/",
+      "sentiment": "neutral",
+      "score": 0.488,
+      "topic": "その他",
+      "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
     },
     {
       "id": "reddit:c:19tyqpmsk9o3p",
@@ -1008,6 +1269,24 @@
       "via": "Arctic Shift"
     },
     {
+      "id": "reddit:c:19tvvp2ubhkqt",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-09T23:32:56Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "...and the problem with Glance enabling itself again? How do you solve that? You've posted the thing everyone already knew because it's the canned response to every revie…",
+      "excerpt": "...and the problem with Glance enabling itself again? How do you solve that? You've posted the thing everyone already knew because it's the canned response to every review on their play store page. You've plumb forgotten the helpful bit, which is going to be especially frustrating in about a month when I'm again search…",
+      "url": "https://www.reddit.com/r/motorola/comments/1yguydt/_/19tvvp2ubhkqt/",
+      "sentiment": "neutral",
+      "score": 0.266,
+      "topic": "その他",
+      "reason": "肯定的な表現が対象サービスへの評価とは確認できません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
       "id": "reddit:c:19tvv252j5lc2",
       "source": "Reddit",
       "brand": "Glance",
@@ -1038,6 +1317,24 @@
       "sentiment": "negative",
       "score": -0.904,
       "topic": "その他",
+      "reason": "不満・問題を表す表現が見られます",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:p:1yh3fsg",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-09T22:59:18Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "How to disable this lock screen feature?",
+      "excerpt": "What in the holy hell is this awful lock screen feature/ads/info and how do I get rid of it? It's not Glance or whatever the motorola generic one is called. I can't find anything but it just started popping up and I can't get rid of it for the life of me.",
+      "url": "https://www.reddit.com/r/motorola/comments/1yh3fsg/",
+      "sentiment": "negative",
+      "score": -0.632,
+      "topic": "停止・削除",
       "reason": "不満・問題を表す表現が見られます",
       "classifier": "v5-vader-rules",
       "community": "r/motorola",
@@ -1111,6 +1408,24 @@
       "score": 0.494,
       "topic": "その他",
       "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:p:1ygy3gf",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-09T19:07:09Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "How do I turn off all these ads?! They just started today.",
+      "excerpt": "I can't stand Glance and I disable/force stop it every time my phone restarts. But now there's all this crap on my phone every time I open it? Glance is disabled, so I am not even sure what this is. Never had this issue before today, not sure if it's part of an update? Thanks in advance for any help!",
+      "url": "https://www.reddit.com/r/motorola/comments/1ygy3gf/",
+      "sentiment": "negative",
+      "score": -0.496,
+      "topic": "勝手に有効化",
+      "reason": "否定的な表現が見られます（VADER推定）",
       "classifier": "v5-vader-rules",
       "community": "r/motorola",
       "via": "Arctic Shift"
@@ -1255,6 +1570,24 @@
       "score": 0.052,
       "topic": "その他",
       "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:p:1yguydt",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-09T17:00:40Z",
+      "first_seen": "2026-12-18T02:28:35Z",
+      "title": "Any way to disable glance!??",
+      "excerpt": "I'm never buying a Motorola again. That they think it's acceptable to install malware on my phone without my permission and make it impossible to remove. When I go to turn on my phone with a thumbprint I want to push this out of my phone and be taken directly to my home screen. Now I'm taking to advertising that I have…",
+      "url": "https://www.reddit.com/r/motorola/comments/1yguydt/",
+      "sentiment": "negative",
+      "score": -0.613,
+      "topic": "勝手に有効化",
+      "reason": "不満・問題を表す表現が見られます",
       "classifier": "v5-vader-rules",
       "community": "r/motorola",
       "via": "Arctic Shift"
@@ -15500,6 +15833,24 @@
       "via": "Arctic Shift"
     },
     {
+      "id": "reddit:p:1iiyx16",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2025-02-06T09:44:55Z",
+      "first_seen": "2026-12-18T02:29:27Z",
+      "title": "What makes Glance a great choice for a dynamic Lock Screen For Phone experience?",
+      "excerpt": "What are features of glance that makes it a unique lock screen for Android phones",
+      "url": "https://www.reddit.com/r/androidapps/comments/1iiyx16/",
+      "sentiment": "positive",
+      "score": 0.772,
+      "topic": "その他",
+      "reason": "好意的な表現が見られます",
+      "classifier": "v5-vader-rules",
+      "community": "r/androidapps",
+      "via": "Arctic Shift"
+    },
+    {
       "id": "reddit:c:m528oaf",
       "source": "Reddit",
       "brand": "Glance",
@@ -15674,6 +16025,42 @@
       "sentiment": "neutral",
       "score": 0.0,
       "topic": "その他",
+      "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:c:llsufo0",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2024-09-06T14:36:02Z",
+      "first_seen": "2026-12-18T02:29:27Z",
+      "title": "Hello, u/[Amandasch44](https://www.reddit.com/user/Amandasch44/). We're sad to hear you're concerned about your screen and want to turn off the media content that appears…",
+      "excerpt": "…media content that appears on your locked screen. Let me help you with this. Here's the procedure you can follow. Stop the Glance feature * by heading to Settings * Apps and search for \"Motorola Display. * If you want, you can turn off Glance permanently from this screen. Please keep us posted about this matter. - Aria",
+      "url": "https://www.reddit.com/r/motorola/comments/1fa0izv/_/llsufo0/",
+      "sentiment": "neutral",
+      "score": 0.109,
+      "topic": "コンテンツ",
+      "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:c:llqranw",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2024-09-06T03:47:04Z",
+      "first_seen": "2026-12-18T02:29:27Z",
+      "title": "The Moto Display? Glance: Settings -> Home & Lock Screen -> Lock Screen -> Glance -> Enable Glance on LockScreen if you want that screen just gone entirely Wake Display: …",
+      "excerpt": "The Moto Display? Glance: Settings -> Home & Lock Screen -> Lock Screen -> Glance -> Enable Glance on LockScreen if you want that screen just gone entirely Wake Display: Settings -> Home & Lock Screen -> Lock Screen -> Wake display -> Disable \"Tapping the display\" and \"Moving the phone\"",
+      "url": "https://www.reddit.com/r/motorola/comments/1fa0izv/_/llqranw/",
+      "sentiment": "neutral",
+      "score": 0.077,
+      "topic": "停止・削除",
       "reason": "明確な肯定・否定が見られません",
       "classifier": "v5-vader-rules",
       "community": "r/motorola",
@@ -15878,6 +16265,24 @@
       "via": "Arctic Shift"
     },
     {
+      "id": "reddit:c:kziiqjq",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2024-04-14T10:21:10Z",
+      "first_seen": "2026-12-18T02:29:27Z",
+      "title": "1. It should. $500 for a Galaxy one is equivalent to like $350 or $400 from Xiaomi, spec wise. If it can't beat it then it doesn't have place in the market. Like I mentio…",
+      "excerpt": "…obably spend less like $350 or $400. There's no way they'll give this phone a second glance. 2. The ultra is nothing more than just a very niche product like it has been since Mi10 Ultra so suggesting it to follow the same thing is not a smart move. 3. It just came out, sure, but do you know how many phones are release…",
+      "url": "https://www.reddit.com/r/Xiaomi/comments/1c30a5l/_/kziiqjq/",
+      "sentiment": "unclear",
+      "score": 0.724,
+      "topic": "性能・電池",
+      "reason": "肯定・否定の両方の表現を含みます",
+      "classifier": "v5-vader-rules",
+      "community": "r/Xiaomi",
+      "via": "Arctic Shift"
+    },
+    {
       "id": "reddit:c:kqqxjvr",
       "source": "Reddit",
       "brand": "Glance",
@@ -15980,6 +16385,24 @@
       "sentiment": "neutral",
       "score": 0.686,
       "topic": "その他",
+      "reason": "肯定的な表現が対象サービスへの評価とは確認できません",
+      "classifier": "v5-vader-rules",
+      "community": "r/Xiaomi",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:p:11ogn7y",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2023-03-11T10:16:50Z",
+      "first_seen": "2026-12-18T02:29:27Z",
+      "title": "MIUI 14 Update should I do it? - Mi 11 Lite NE 5G",
+      "excerpt": "…OM who would be able to help me decide if it's worth it or not? TL/DR: I messed up by restarting my phone so now I have MIUI 14.0.4, so far so good but I haven't gotten to test it, fingers crossed. Also if someone knows how to remove Glance for MI and the hide keyboard button without removing the bar please let me know",
+      "url": "https://www.reddit.com/r/Xiaomi/comments/11ogn7y/",
+      "sentiment": "neutral",
+      "score": 0.728,
+      "topic": "停止・削除",
       "reason": "肯定的な表現が対象サービスへの評価とは確認できません",
       "classifier": "v5-vader-rules",
       "community": "r/Xiaomi",
@@ -16399,6 +16822,11 @@
     {
       "date": "2026-12-17",
       "new_reactions": 0,
+      "new_news": 0
+    },
+    {
+      "date": "2026-12-18",
+      "new_reactions": 19,
       "new_news": 0
     }
   ],
@@ -16987,6 +17415,18 @@
         "Reddit comments r/realme: HTTP 422",
         "comments r/AndroidQuestions: keyword timeout; recent-only fallback",
         "comments r/androidapps: keyword timeout; recent-only fallback"
+      ]
+    },
+    {
+      "at": "2026-12-18T02:28:35Z",
+      "sources_ok": 21,
+      "sources_total": 21,
+      "new": 19,
+      "errors": [
+        "posts r/xiaomi: keyword timeout; recent-only fallback",
+        "posts r/realme: keyword timeout; recent-only fallback",
+        "comments r/xiaomi: keyword timeout; recent-only fallback",
+        "comments r/realme: keyword timeout; recent-only fallback"
       ]
     }
   ]
