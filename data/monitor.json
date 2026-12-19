@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T02:28:35Z",
+  "updated_at": "2026-12-19T02:17:10Z",
   "backfill": {
     "start": "2022-01",
-    "last_attempt": "2026-12-18T02:29:27Z",
+    "last_attempt": "2026-12-19T02:17:55Z",
     "total_windows": 300,
-    "completed_windows": 204,
+    "completed_windows": 208,
     "completed": [
       "2022-01/comments/motorola/body/Glance",
       "2022-01/comments/xiaomi/body/Glance",
@@ -105,6 +105,7 @@
       "2024-02/comments/motorola/body/Glance",
       "2024-02/comments/xiaomi/body/Glance",
       "2024-03/comments/motorola/body/Glance",
+      "2024-03/comments/xiaomi/body/Glance",
       "2024-03/posts/androidapps/title/Unity Aura",
       "2024-03/posts/motorola/title/Glance",
       "2024-03/posts/xiaomi/title/Glance",
@@ -132,6 +133,7 @@
       "2024-09/posts/xiaomi/title/Glance",
       "2024-10/comments/motorola/body/Glance",
       "2024-10/comments/xiaomi/body/Glance",
+      "2024-11/comments/motorola/body/Glance",
       "2024-11/comments/xiaomi/body/Glance",
       "2024-12/comments/motorola/body/Glance",
       "2025-01/comments/motorola/body/Glance",
@@ -158,6 +160,7 @@
       "2025-07/comments/xiaomi/body/Glance",
       "2025-07/posts/xiaomi/title/Glance",
       "2025-08/comments/xiaomi/body/Glance",
+      "2025-08/posts/androidapps/title/Unity Aura",
       "2025-08/posts/motorola/title/Glance",
       "2025-08/posts/xiaomi/title/Glance",
       "2025-09/comments/motorola/body/Glance",
@@ -179,6 +182,7 @@
       "2026-02/posts/androidapps/title/Unity Aura",
       "2026-02/posts/motorola/title/Glance",
       "2026-02/posts/xiaomi/title/Glance",
+      "2026-03/comments/motorola/body/Glance",
       "2026-03/comments/xiaomi/body/Glance",
       "2026-03/posts/androidapps/title/Unity Aura",
       "2026-04/comments/motorola/body/Glance",
@@ -250,7 +254,7 @@
         "mode": "unfiltered"
       },
       "2022-04/posts/androidapps/title/Unity Aura": {
-        "after": 1650533004,
+        "after": 1650934160,
         "mode": "unfiltered"
       },
       "2022-06/posts/xiaomi/title/Glance": {
@@ -320,10 +324,6 @@
       "2025-08/comments/motorola/body/Glance": {
         "after": 1756405715,
         "mode": "keyword"
-      },
-      "2025-08/posts/androidapps/title/Unity Aura": {
-        "after": 1756353983,
-        "mode": "unfiltered"
       },
       "2026-08/posts/motorola/title/Glance": {
         "after": 1785769685,
@@ -458,7 +458,7 @@
         "mode": "unfiltered"
       },
       "2024-12/posts/xiaomi/title/Glance": {
-        "after": 1733933831,
+        "after": 1734210144,
         "mode": "unfiltered"
       },
       "2024-12/posts/androidapps/title/Unity Aura": {
@@ -486,35 +486,35 @@
         "mode": "unfiltered"
       },
       "2022-02/posts/xiaomi/title/Glance": {
-        "after": 1644497862,
+        "after": 1644832003,
         "mode": "unfiltered"
       },
       "2023-02/posts/xiaomi/title/Glance": {
-        "after": 1676631083,
+        "after": 1676925877,
         "mode": "unfiltered"
       },
       "2024-02/posts/xiaomi/title/Glance": {
-        "after": 1708015561,
+        "after": 1708275228,
         "mode": "unfiltered"
       },
       "2024-02/posts/androidapps/title/Unity Aura": {
-        "after": 1707640234,
+        "after": 1707939564,
         "mode": "unfiltered"
       },
       "2025-02/posts/androidapps/title/Unity Aura": {
-        "after": 1738856108,
+        "after": 1739193869,
         "mode": "unfiltered"
       },
       "2025-03/posts/motorola/title/Glance": {
-        "after": 1741531994,
+        "after": 1742124319,
         "mode": "unfiltered"
       },
       "2026-03/posts/motorola/title/Glance": {
-        "after": 1772913245,
+        "after": 1773366550,
         "mode": "unfiltered"
       },
       "2026-03/posts/xiaomi/title/Glance": {
-        "after": 1773444459,
+        "after": 1774189504,
         "mode": "unfiltered"
       },
       "2023-04/posts/androidapps/title/Unity Aura": {
@@ -554,11 +554,11 @@
         "mode": "unfiltered"
       },
       "2022-03/posts/xiaomi/title/Glance": {
-        "after": 1646676622,
+        "after": 1646924038,
         "mode": "unfiltered"
       },
       "2023-04/posts/xiaomi/title/Glance": {
-        "after": 1681126215,
+        "after": 1681404675,
         "mode": "unfiltered"
       },
       "2023-05/posts/motorola/title/Glance": {
@@ -574,32 +574,25 @@
         "mode": "keyword"
       },
       "2025-02/posts/motorola/title/Glance": {
-        "after": 1738604071,
+        "after": 1739114268,
         "mode": "unfiltered"
       },
       "2025-02/posts/xiaomi/title/Glance": {
-        "after": 1738522123,
+        "after": 1738868092,
         "mode": "unfiltered"
-      },
-      "2026-03/comments/motorola/body/Glance": {
-        "after": 1774831978,
-        "mode": "keyword"
       }
     },
     "attempts": {
-      "2024-03/comments/xiaomi/body/Glance": 14,
       "2024-01/posts/androidapps/title/Unity Aura": 2,
       "2024-02/posts/motorola/title/Glance": 2,
       "2025-04/posts/motorola/title/Glance": 1,
       "2026-04/posts/motorola/title/Glance": 1,
       "2026-04/posts/xiaomi/title/Glance": 1,
-      "2022-04/posts/androidapps/title/Unity Aura": 1,
       "2022-05/posts/xiaomi/title/Glance": 1,
       "2024-05/posts/xiaomi/title/Glance": 1,
       "2025-05/posts/xiaomi/title/Glance": 1,
-      "2024-11/comments/motorola/body/Glance": 14,
       "2022-06/posts/xiaomi/title/Glance": 1,
-      "2024-12/comments/xiaomi/body/Glance": 14,
+      "2024-12/comments/xiaomi/body/Glance": 15,
       "2025-01/posts/androidapps/title/Unity Aura": 2,
       "2026-01/posts/xiaomi/title/Glance": 2,
       "2022-01/posts/xiaomi/title/Glance": 2,
@@ -608,7 +601,6 @@
       "2025-05/posts/androidapps/title/Unity Aura": 1,
       "2026-05/comments/motorola/body/Glance": 1,
       "2024-06/posts/androidapps/title/Unity Aura": 1,
-      "2023-04/posts/xiaomi/title/Glance": 1,
       "2025-06/posts/motorola/title/Glance": 1,
       "2023-05/posts/motorola/title/Glance": 1,
       "2022-07/posts/motorola/title/Glance": 1,
@@ -668,7 +660,7 @@
       "2025-11/posts/androidapps/title/Unity Aura": 1,
       "2024-12/posts/androidapps/title/Unity Aura": 1,
       "2025-12/posts/xiaomi/title/Glance": 1,
-      "2022-02/posts/xiaomi/title/Glance": 1
+      "2023-03/posts/xiaomi/title/Glance": 1
     },
     "saturated": [
       "2022-01/posts/xiaomi/title/Glance",
@@ -734,7 +726,6 @@
       "2025-07/posts/androidapps/title/Unity Aura",
       "2025-07/posts/motorola/title/Glance",
       "2025-08/comments/motorola/body/Glance",
-      "2025-08/posts/androidapps/title/Unity Aura",
       "2025-09/posts/androidapps/title/Unity Aura",
       "2025-09/posts/motorola/title/Glance",
       "2025-10/comments/motorola/body/Glance",
@@ -746,7 +737,6 @@
       "2025-12/posts/androidapps/title/Unity Aura",
       "2025-12/posts/xiaomi/title/Glance",
       "2026-01/posts/xiaomi/title/Glance",
-      "2026-03/comments/motorola/body/Glance",
       "2026-03/posts/motorola/title/Glance",
       "2026-03/posts/xiaomi/title/Glance",
       "2026-04/posts/motorola/title/Glance",
@@ -766,14 +756,28 @@
       "2026-11/posts/xiaomi/title/Glance"
     ],
     "errors": [
-      "2022-02/posts/xiaomi/title/Glance: HTTP 422",
-      "2024-03/comments/xiaomi/body/Glance: HTTP 422",
-      "2024-11/comments/motorola/body/Glance: HTTP 422",
-      "2024-12/comments/xiaomi/body/Glance: HTTP 422"
+      "2024-12/comments/xiaomi/body/Glance: HTTP 422",
+      "2023-03/posts/xiaomi/title/Glance: HTTP 422"
     ],
     "note": "Completed windows exhausted their available query pages. The archive may be incomplete; date pagination may miss same-second posts."
   },
   "items": [
+    {
+      "id": "bsky:at://did:plc:tev4h3tjxv4f4dtazzcxtd77/app.bsky.feed.post/3n4y3cnnopc2x",
+      "source": "Bluesky",
+      "brand": "Industry",
+      "kind": "reaction",
+      "published_at": "2026-12-18T22:49:14Z",
+      "first_seen": "2026-12-19T02:17:10Z",
+      "title": "I was seeing obvious AI slop over a year ago being advertised on my Kindle to the point where I made sure my next Kindle didn't have lock screen ads so I didn't have to d…",
+      "excerpt": "I was seeing obvious AI slop over a year ago being advertised on my Kindle to the point where I made sure my next Kindle didn't have lock screen ads so I didn't have to deal with that shit",
+      "url": "https://bsky.app/profile/did:plc:tev4h3tjxv4f4dtazzcxtd77/post/3n4y3cnnopc2x",
+      "sentiment": "neutral",
+      "score": -0.318,
+      "topic": "その他",
+      "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules"
+    },
     {
       "id": "bsky:at://did:plc:alaucdrnrnzlrrrh6evh2etw/app.bsky.feed.post/3n4vw7auxqs26",
       "source": "Bluesky",
@@ -1263,24 +1267,6 @@
       "sentiment": "neutral",
       "score": 0.691,
       "topic": "広告への不満",
-      "reason": "肯定的な表現が対象サービスへの評価とは確認できません",
-      "classifier": "v5-vader-rules",
-      "community": "r/motorola",
-      "via": "Arctic Shift"
-    },
-    {
-      "id": "reddit:c:19tvvp2ubhkqt",
-      "source": "Reddit",
-      "brand": "Glance",
-      "kind": "reaction",
-      "published_at": "2026-12-09T23:32:56Z",
-      "first_seen": "2026-12-18T02:28:35Z",
-      "title": "...and the problem with Glance enabling itself again? How do you solve that? You've posted the thing everyone already knew because it's the canned response to every revie…",
-      "excerpt": "...and the problem with Glance enabling itself again? How do you solve that? You've posted the thing everyone already knew because it's the canned response to every review on their play store page. You've plumb forgotten the helpful bit, which is going to be especially frustrating in about a month when I'm again search…",
-      "url": "https://www.reddit.com/r/motorola/comments/1yguydt/_/19tvvp2ubhkqt/",
-      "sentiment": "neutral",
-      "score": 0.266,
-      "topic": "その他",
       "reason": "肯定的な表現が対象サービスへの評価とは確認できません",
       "classifier": "v5-vader-rules",
       "community": "r/motorola",
@@ -11207,6 +11193,42 @@
       "via": "Arctic Shift"
     },
     {
+      "id": "reddit:c:odkmpvu",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-03-31T20:48:07Z",
+      "first_seen": "2026-12-19T02:17:55Z",
+      "title": "Just sent feedback since I am STILL getting this ad! It went away for a bit but now it's back, so here I am scouring Reddit for a fix. I keep setting the lock screen noti…",
+      "excerpt": "…notification style to list, which my phone helpfully warns me is not compatible with Glance. GOOD! But it keeps changing back to chip so that I keep getting the damn Glance ad when I pick up my phone! How the fuck is it okay to change my settings without my consent? Who thought this was okay? It is not okay. It's bad e…",
+      "url": "https://www.reddit.com/r/motorola/comments/1o8hv38/_/odkmpvu/",
+      "sentiment": "negative",
+      "score": 0.479,
+      "topic": "勝手に有効化",
+      "reason": "不満・問題を表す表現が見られます",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:c:od92q06",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-03-30T03:43:44Z",
+      "first_seen": "2026-12-19T02:17:55Z",
+      "title": "Glance does not have to be enabled, I know about that mistake. I find Motorola bloatware to be minimal and non invasive, some things some people will want, depends on wha…",
+      "excerpt": "Glance does not have to be enabled, I know about that mistake. I find Motorola bloatware to be minimal and non invasive, some things some people will want, depends on what you like to do with your phone.",
+      "url": "https://www.reddit.com/r/motorola/comments/1s39c7t/_/od92q06/",
+      "sentiment": "negative",
+      "score": 0.103,
+      "topic": "広告への不満",
+      "reason": "不満・問題を表す表現が見られます",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
       "id": "reddit:c:ocz97ax",
       "source": "Reddit",
       "brand": "Glance",
@@ -15833,6 +15855,24 @@
       "via": "Arctic Shift"
     },
     {
+      "id": "reddit:p:1iji654",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2025-02-07T00:31:50Z",
+      "first_seen": "2026-12-19T02:17:55Z",
+      "title": "How to activate Glance?",
+      "excerpt": "My phone has a new Glance setting which enabled a weather widget on my lock screen. It gave me notification to click \"Try Now\" and make it permanent but I swiped to fast and missed it. I can't find in my weather app how to reactive it.. any suggestions?",
+      "url": "https://www.reddit.com/r/motorola/comments/1iji654/",
+      "sentiment": "negative",
+      "score": -0.487,
+      "topic": "その他",
+      "reason": "否定的な表現が見られます（VADER推定）",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
       "id": "reddit:p:1iiyx16",
       "source": "Reddit",
       "brand": "Glance",
@@ -15959,6 +15999,24 @@
       "via": "Arctic Shift"
     },
     {
+      "id": "reddit:c:lyp2m7d",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2024-11-24T05:09:11Z",
+      "first_seen": "2026-12-19T02:17:55Z",
+      "title": "There must be an option in settings , live lockscreen or under apps , show system apps > glance , or lockscreen app , you can disable it.",
+      "excerpt": "There must be an option in settings , live lockscreen or under apps , show system apps > glance , or lockscreen app , you can disable it.",
+      "url": "https://www.reddit.com/r/motorola/comments/1gy6fml/_/lyp2m7d/",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "topic": "停止・削除",
+      "reason": "操作案内やサポート返信であり、明確な本人の評価ではありません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
       "id": "reddit:c:lymaqw2",
       "source": "Reddit",
       "brand": "Glance",
@@ -15974,6 +16032,60 @@
       "reason": "肯定的な表現が対象サービスへの評価とは確認できません",
       "classifier": "v5-vader-rules",
       "community": "r/Xiaomi",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:c:lxtm7n3",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2024-11-18T21:28:09Z",
+      "first_seen": "2026-12-19T02:17:55Z",
+      "title": "Hi u/[ososnake](https://www.reddit.com/user/ososnake/) Thank you for posting, we apologize for any inconvenience that you might have experienced. Let me assist you with t…",
+      "excerpt": "…osnake/) Thank you for posting, we apologize for any inconvenience that you might have experienced. Let me assist you with this. you can turn off the Motorola Glance app by going to settings > display > lock screen> Glance for Moto> Toggle it off to disable Glance on your lock screen. Let me know if this helps. -Carlos",
+      "url": "https://www.reddit.com/r/motorola/comments/1gs0fpe/_/lxtm7n3/",
+      "sentiment": "neutral",
+      "score": 0.527,
+      "topic": "停止・削除",
+      "reason": "操作案内やサポート返信であり、明確な本人の評価ではありません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:c:lxg8xdr",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2024-11-16T16:22:37Z",
+      "first_seen": "2026-12-19T02:17:55Z",
+      "title": "Check home page settings, look for glance option , or else settings > apps , show system apps , try to find app glance , disable it , it tracks your data and shows this w…",
+      "excerpt": "Check home page settings, look for glance option , or else settings > apps , show system apps , try to find app glance , disable it , it tracks your data and shows this weird news and wallpapers",
+      "url": "https://www.reddit.com/r/motorola/comments/1gs0fpe/_/lxg8xdr/",
+      "sentiment": "neutral",
+      "score": -0.22,
+      "topic": "停止・削除",
+      "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:c:lvgvflq",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2024-11-05T03:49:58Z",
+      "first_seen": "2026-12-19T02:17:55Z",
+      "title": "Glance? All I'm aware of isn't on the lockscreen, but a search widget on the home screen. which is counted as Google app usage on the lists",
+      "excerpt": "Glance? All I'm aware of isn't on the lockscreen, but a search widget on the home screen. which is counted as Google app usage on the lists",
+      "url": "https://www.reddit.com/r/motorola/comments/1gjsyac/_/lvgvflq/",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "topic": "その他",
+      "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
       "via": "Arctic Shift"
     },
     {
@@ -16828,6 +16940,11 @@
       "date": "2026-12-18",
       "new_reactions": 19,
       "new_news": 0
+    },
+    {
+      "date": "2026-12-19",
+      "new_reactions": 1,
+      "new_news": 0
     }
   ],
   "runs": [
@@ -17427,6 +17544,19 @@
         "posts r/realme: keyword timeout; recent-only fallback",
         "comments r/xiaomi: keyword timeout; recent-only fallback",
         "comments r/realme: keyword timeout; recent-only fallback"
+      ]
+    },
+    {
+      "at": "2026-12-19T02:17:10Z",
+      "sources_ok": 20,
+      "sources_total": 21,
+      "new": 1,
+      "errors": [
+        "posts r/motorola: keyword timeout; recent-only fallback",
+        "posts r/xiaomi: keyword timeout; recent-only fallback",
+        "posts r/realme: keyword timeout; recent-only fallback",
+        "Reddit comments r/motorola: HTTP 422",
+        "comments r/AndroidQuestions: keyword timeout; recent-only fallback"
       ]
     }
   ]
