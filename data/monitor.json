@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T01:59:03Z",
+  "updated_at": "2026-12-21T02:17:29Z",
   "backfill": {
     "start": "2022-01",
-    "last_attempt": "2026-12-20T01:59:45Z",
+    "last_attempt": "2026-12-21T02:18:16Z",
     "total_windows": 300,
-    "completed_windows": 209,
+    "completed_windows": 211,
     "completed": [
       "2022-01/comments/motorola/body/Glance",
       "2022-01/comments/xiaomi/body/Glance",
@@ -21,6 +21,7 @@
       "2022-03/posts/motorola/title/Glance",
       "2022-04/comments/motorola/body/Glance",
       "2022-04/comments/xiaomi/body/Glance",
+      "2022-04/posts/androidapps/title/Unity Aura",
       "2022-04/posts/motorola/title/Glance",
       "2022-04/posts/xiaomi/title/Glance",
       "2022-05/comments/motorola/body/Glance",
@@ -186,6 +187,7 @@
       "2026-03/comments/motorola/body/Glance",
       "2026-03/comments/xiaomi/body/Glance",
       "2026-03/posts/androidapps/title/Unity Aura",
+      "2026-03/posts/xiaomi/title/Glance",
       "2026-04/comments/motorola/body/Glance",
       "2026-04/comments/xiaomi/body/Glance",
       "2026-04/posts/androidapps/title/Unity Aura",
@@ -227,15 +229,15 @@
         "mode": "unfiltered"
       },
       "2025-04/posts/motorola/title/Glance": {
-        "after": 1744876614,
+        "after": 1745499050,
         "mode": "unfiltered"
       },
       "2026-04/posts/motorola/title/Glance": {
-        "after": 1775673570,
+        "after": 1776184556,
         "mode": "unfiltered"
       },
       "2026-04/posts/xiaomi/title/Glance": {
-        "after": 1775467570,
+        "after": 1776169014,
         "mode": "unfiltered"
       },
       "2023-03/posts/xiaomi/title/Glance": {
@@ -243,7 +245,7 @@
         "mode": "unfiltered"
       },
       "2022-05/posts/xiaomi/title/Glance": {
-        "after": 1652801304,
+        "after": 1653132685,
         "mode": "unfiltered"
       },
       "2024-05/posts/xiaomi/title/Glance": {
@@ -252,10 +254,6 @@
       },
       "2025-05/posts/xiaomi/title/Glance": {
         "after": 1746275718,
-        "mode": "unfiltered"
-      },
-      "2022-04/posts/androidapps/title/Unity Aura": {
-        "after": 1651362407,
         "mode": "unfiltered"
       },
       "2022-06/posts/xiaomi/title/Glance": {
@@ -459,7 +457,7 @@
         "mode": "unfiltered"
       },
       "2024-12/posts/xiaomi/title/Glance": {
-        "after": 1734498271,
+        "after": 1734755541,
         "mode": "unfiltered"
       },
       "2024-12/posts/androidapps/title/Unity Aura": {
@@ -487,43 +485,39 @@
         "mode": "unfiltered"
       },
       "2022-02/posts/xiaomi/title/Glance": {
-        "after": 1645082740,
+        "after": 1645348677,
         "mode": "unfiltered"
       },
       "2023-02/posts/xiaomi/title/Glance": {
-        "after": 1677233874,
+        "after": 1677578164,
         "mode": "unfiltered"
       },
       "2024-02/posts/xiaomi/title/Glance": {
-        "after": 1708549827,
+        "after": 1708811355,
         "mode": "unfiltered"
       },
       "2024-02/posts/androidapps/title/Unity Aura": {
-        "after": 1707939564,
+        "after": 1708304447,
         "mode": "unfiltered"
       },
       "2025-02/posts/androidapps/title/Unity Aura": {
-        "after": 1739452744,
+        "after": 1739780224,
         "mode": "unfiltered"
       },
       "2025-03/posts/motorola/title/Glance": {
-        "after": 1742725020,
+        "after": 1743332591,
         "mode": "unfiltered"
       },
       "2026-03/posts/motorola/title/Glance": {
-        "after": 1773939153,
-        "mode": "unfiltered"
-      },
-      "2026-03/posts/xiaomi/title/Glance": {
-        "after": 1774893223,
+        "after": 1774623580,
         "mode": "unfiltered"
       },
       "2023-04/posts/androidapps/title/Unity Aura": {
-        "after": 1681672669,
+        "after": 1682023122,
         "mode": "unfiltered"
       },
       "2024-04/posts/xiaomi/title/Glance": {
-        "after": 1712772768,
+        "after": 1713019931,
         "mode": "unfiltered"
       },
       "2025-05/posts/androidapps/title/Unity Aura": {
@@ -555,11 +549,11 @@
         "mode": "unfiltered"
       },
       "2022-03/posts/xiaomi/title/Glance": {
-        "after": 1647146462,
+        "after": 1647367707,
         "mode": "unfiltered"
       },
       "2023-04/posts/xiaomi/title/Glance": {
-        "after": 1681732556,
+        "after": 1682093129,
         "mode": "unfiltered"
       },
       "2023-05/posts/motorola/title/Glance": {
@@ -575,19 +569,17 @@
         "mode": "keyword"
       },
       "2025-02/posts/motorola/title/Glance": {
-        "after": 1739114268,
+        "after": 1739616074,
         "mode": "unfiltered"
       },
       "2025-02/posts/xiaomi/title/Glance": {
-        "after": 1739236421,
+        "after": 1739702727,
         "mode": "unfiltered"
       }
     },
     "attempts": {
       "2024-01/posts/androidapps/title/Unity Aura": 2,
       "2024-02/posts/motorola/title/Glance": 2,
-      "2026-04/posts/xiaomi/title/Glance": 1,
-      "2022-05/posts/xiaomi/title/Glance": 1,
       "2024-05/posts/xiaomi/title/Glance": 1,
       "2025-05/posts/xiaomi/title/Glance": 1,
       "2022-06/posts/xiaomi/title/Glance": 1,
@@ -656,15 +648,12 @@
       "2025-11/posts/androidapps/title/Unity Aura": 1,
       "2024-12/posts/androidapps/title/Unity Aura": 1,
       "2025-12/posts/xiaomi/title/Glance": 1,
-      "2023-03/posts/xiaomi/title/Glance": 2,
-      "2024-02/posts/androidapps/title/Unity Aura": 1,
-      "2025-02/posts/motorola/title/Glance": 1
+      "2023-03/posts/xiaomi/title/Glance": 2
     },
     "saturated": [
       "2022-01/posts/xiaomi/title/Glance",
       "2022-02/posts/xiaomi/title/Glance",
       "2022-03/posts/xiaomi/title/Glance",
-      "2022-04/posts/androidapps/title/Unity Aura",
       "2022-05/posts/xiaomi/title/Glance",
       "2022-06/posts/xiaomi/title/Glance",
       "2022-07/posts/motorola/title/Glance",
@@ -736,7 +725,6 @@
       "2025-12/posts/xiaomi/title/Glance",
       "2026-01/posts/xiaomi/title/Glance",
       "2026-03/posts/motorola/title/Glance",
-      "2026-03/posts/xiaomi/title/Glance",
       "2026-04/posts/motorola/title/Glance",
       "2026-04/posts/xiaomi/title/Glance",
       "2026-05/comments/motorola/body/Glance",
@@ -753,14 +741,58 @@
       "2026-11/posts/motorola/title/Glance",
       "2026-11/posts/xiaomi/title/Glance"
     ],
-    "errors": [
-      "2024-02/posts/androidapps/title/Unity Aura: HTTP 422",
-      "2025-02/posts/motorola/title/Glance: HTTP 422",
-      "2023-03/posts/xiaomi/title/Glance: HTTP 422"
-    ],
+    "errors": [],
     "note": "Completed windows exhausted their available query pages. The archive may be incomplete; date pagination may miss same-second posts."
   },
   "items": [
+    {
+      "id": "bsky:at://did:plc:ubzuhdxjwwjizqwbsc36pdtk/app.bsky.feed.post/3n54v2sc5as2x",
+      "source": "Bluesky",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-20T20:40:47Z",
+      "first_seen": "2026-12-21T02:17:29Z",
+      "title": "3:30 PM on a Sunday afternoon five days before Christmas and I see a text message pop up on my phone. I glance over and see my new boss's name on the lock screen.",
+      "excerpt": "3:30 PM on a Sunday afternoon five days before Christmas and I see a text message pop up on my phone. I glance over and see my new boss's name on the lock screen.",
+      "url": "https://bsky.app/profile/did:plc:ubzuhdxjwwjizqwbsc36pdtk/post/3n54v2sc5as2x",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "topic": "広告への不満",
+      "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules"
+    },
+    {
+      "id": "bsky:at://did:plc:alaucdrnrnzlrrrh6evh2etw/app.bsky.feed.post/3n53u7gyync2d",
+      "source": "Bluesky",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-20T10:52:49Z",
+      "first_seen": "2026-12-21T02:17:29Z",
+      "title": "Submitted our HarmonyOS build alongside iOS/macOS. Key UX difference for Lock Screen info (gates, codes, timers): iOS leans on Dynamic Island + Live Activities; HarmonyOS…",
+      "excerpt": "Submitted our HarmonyOS build alongside iOS/macOS. Key UX difference for Lock Screen info (gates, codes, timers): iOS leans on Dynamic Island + Live Activities; HarmonyOS pairs Live View with desktop service cards. Same wish: glance once, clear fast. Which OS handles it better? #indiedev",
+      "url": "https://bsky.app/profile/did:plc:alaucdrnrnzlrrrh6evh2etw/post/3n53u7gyync2d",
+      "sentiment": "positive",
+      "score": 0.869,
+      "topic": "その他",
+      "reason": "好意的な表現が見られます（VADER推定）",
+      "classifier": "v5-vader-rules"
+    },
+    {
+      "id": "bsky:at://did:plc:dn4zbfs5xe3r2mrtmqsm4ev7/app.bsky.feed.post/3n53fkta5tk2g",
+      "source": "Bluesky",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-20T06:30:45Z",
+      "first_seen": "2026-12-21T02:17:29Z",
+      "title": "That usually means Glance is tied to the lock screen, not just sitting as a normal app. Try Settings > Lock screen and switch off Glance/Dynamic lock screen, then Setting…",
+      "excerpt": "That usually means Glance is tied to the lock screen, not just sitting as a normal app. Try Settings > Lock screen and switch off Glance/Dynamic lock screen, then Settings > Apps > Glance > Disable — if that's greyed out, uninstall its updates first. Menu names vary slightly by brand.",
+      "url": "https://bsky.app/profile/did:plc:dn4zbfs5xe3r2mrtmqsm4ev7/post/3n53fkta5tk2g",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "topic": "停止・削除",
+      "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules"
+    },
     {
       "id": "bsky:at://did:plc:tev4h3tjxv4f4dtazzcxtd77/app.bsky.feed.post/3n4y3cnnopc2x",
       "source": "Bluesky",
@@ -1266,6 +1298,24 @@
       "sentiment": "neutral",
       "score": 0.691,
       "topic": "広告への不満",
+      "reason": "肯定的な表現が対象サービスへの評価とは確認できません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
+      "id": "reddit:c:19tvvp2ubhkqt",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-12-09T23:32:56Z",
+      "first_seen": "2026-12-21T02:17:29Z",
+      "title": "...and the problem with Glance enabling itself again? How do you solve that? You've posted the thing everyone already knew because it's the canned response to every revie…",
+      "excerpt": "...and the problem with Glance enabling itself again? How do you solve that? You've posted the thing everyone already knew because it's the canned response to every review on their play store page. You've plumb forgotten the helpful bit, which is going to be especially frustrating in about a month when I'm again search…",
+      "url": "https://www.reddit.com/r/motorola/comments/1yguydt/_/19tvvp2ubhkqt/",
+      "sentiment": "neutral",
+      "score": 0.266,
+      "topic": "その他",
       "reason": "肯定的な表現が対象サービスへの評価とは確認できません",
       "classifier": "v5-vader-rules",
       "community": "r/motorola",
@@ -11012,6 +11062,24 @@
       "via": "Arctic Shift"
     },
     {
+      "id": "reddit:p:1sikyva",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-04-11T14:44:56Z",
+      "first_seen": "2026-12-21T02:18:16Z",
+      "title": "After restarting phone, wallpaper keeps changing automatically",
+      "excerpt": "…y Edge 60 Pro (having latest available software) the wallpaper keeps changing automatically. I have not changed any settings and have also disabled Glance app, but this issue still exists. I don't understand why it is happening or what can be done to solve this. Please help if you know how to resolve this issue. Thanks",
+      "url": "https://www.reddit.com/r/motorola/comments/1sikyva/",
+      "sentiment": "neutral",
+      "score": 0.947,
+      "topic": "コンテンツ",
+      "reason": "肯定的な表現が対象サービスへの評価とは確認できません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
       "id": "reddit:c:ofjkhqv",
       "source": "Reddit",
       "brand": "Glance",
@@ -11084,6 +11152,24 @@
       "via": "Arctic Shift"
     },
     {
+      "id": "reddit:p:1shmhed",
+      "source": "Reddit",
+      "brand": "Glance",
+      "kind": "reaction",
+      "published_at": "2026-04-10T13:25:00Z",
+      "first_seen": "2026-12-21T02:18:16Z",
+      "title": "UI Bloat",
+      "excerpt": "Anyone know how to get rid of this on the lock screen? I disabled news and uninstalled glance already.",
+      "url": "https://www.reddit.com/r/motorola/comments/1shmhed/",
+      "sentiment": "neutral",
+      "score": 0.0,
+      "topic": "停止・削除",
+      "reason": "明確な肯定・否定が見られません",
+      "classifier": "v5-vader-rules",
+      "community": "r/motorola",
+      "via": "Arctic Shift"
+    },
+    {
       "id": "reddit:c:of75tr2",
       "source": "Reddit",
       "brand": "Glance",
@@ -11149,24 +11235,6 @@
       "url": "https://www.reddit.com/r/motorola/comments/1sennq9/_/oer8j6s/",
       "sentiment": "negative",
       "score": -0.342,
-      "topic": "勝手に有効化",
-      "reason": "不満・問題を表す表現が見られます",
-      "classifier": "v5-vader-rules",
-      "community": "r/motorola",
-      "via": "Arctic Shift"
-    },
-    {
-      "id": "reddit:p:1sennq9",
-      "source": "Reddit",
-      "brand": "Industry",
-      "kind": "reaction",
-      "published_at": "2026-04-07T06:01:52Z",
-      "first_seen": "2026-12-20T01:59:45Z",
-      "title": "Removing ads and spam from Motorola Edge 50 Neo",
-      "excerpt": "… I recently looked at her phone and noticed all this spam! There are even ads on her lock screen. My mum isn't tech savvy and her eyesight isn't the best so I don't want her seeing and clicking things she shouldn't. Could anyone let me know what things I should clear from her phone/what settings I should adjust? (I saw…",
-      "url": "https://www.reddit.com/r/motorola/comments/1sennq9/",
-      "sentiment": "negative",
-      "score": -0.786,
       "topic": "勝手に有効化",
       "reason": "不満・問題を表す表現が見られます",
       "classifier": "v5-vader-rules",
@@ -16985,6 +17053,11 @@
       "date": "2026-12-20",
       "new_reactions": 0,
       "new_news": 0
+    },
+    {
+      "date": "2026-12-21",
+      "new_reactions": 4,
+      "new_news": 0
     }
   ],
   "runs": [
@@ -17609,6 +17682,18 @@
         "posts r/xiaomi: keyword timeout; recent-only fallback",
         "posts r/realme: keyword timeout; recent-only fallback",
         "comments r/motorola: keyword timeout; recent-only fallback"
+      ]
+    },
+    {
+      "at": "2026-12-21T02:17:29Z",
+      "sources_ok": 21,
+      "sources_total": 21,
+      "new": 4,
+      "errors": [
+        "posts r/motorola: keyword timeout; recent-only fallback",
+        "posts r/xiaomi: keyword timeout; recent-only fallback",
+        "posts r/realme: keyword timeout; recent-only fallback",
+        "comments r/xiaomi: keyword timeout; recent-only fallback"
       ]
     }
   ]
