@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T02:17:29Z",
+  "updated_at": "2026-12-22T03:57:54Z",
   "backfill": {
     "start": "2022-01",
-    "last_attempt": "2026-12-21T02:18:16Z",
+    "last_attempt": "2026-12-22T03:58:50Z",
     "total_windows": 300,
     "completed_windows": 211,
     "completed": [
@@ -580,7 +580,7 @@
     "attempts": {
       "2024-01/posts/androidapps/title/Unity Aura": 2,
       "2024-02/posts/motorola/title/Glance": 2,
-      "2024-05/posts/xiaomi/title/Glance": 1,
+      "2024-05/posts/xiaomi/title/Glance": 2,
       "2025-05/posts/xiaomi/title/Glance": 1,
       "2022-06/posts/xiaomi/title/Glance": 1,
       "2025-01/posts/androidapps/title/Unity Aura": 2,
@@ -590,7 +590,7 @@
       "2026-05/comments/motorola/body/Glance": 1,
       "2024-06/posts/androidapps/title/Unity Aura": 1,
       "2025-06/posts/motorola/title/Glance": 1,
-      "2023-05/posts/motorola/title/Glance": 1,
+      "2023-05/posts/motorola/title/Glance": 2,
       "2022-07/posts/motorola/title/Glance": 1,
       "2026-06/posts/androidapps/title/Unity Aura": 1,
       "2022-07/posts/xiaomi/title/Glance": 1,
@@ -648,7 +648,25 @@
       "2025-11/posts/androidapps/title/Unity Aura": 1,
       "2024-12/posts/androidapps/title/Unity Aura": 1,
       "2025-12/posts/xiaomi/title/Glance": 1,
-      "2023-03/posts/xiaomi/title/Glance": 2
+      "2023-03/posts/xiaomi/title/Glance": 2,
+      "2022-02/posts/xiaomi/title/Glance": 1,
+      "2023-02/posts/xiaomi/title/Glance": 1,
+      "2024-02/posts/xiaomi/title/Glance": 1,
+      "2024-02/posts/androidapps/title/Unity Aura": 1,
+      "2025-02/posts/motorola/title/Glance": 1,
+      "2025-02/posts/xiaomi/title/Glance": 1,
+      "2025-02/posts/androidapps/title/Unity Aura": 1,
+      "2022-03/posts/xiaomi/title/Glance": 1,
+      "2025-03/posts/motorola/title/Glance": 1,
+      "2026-03/posts/motorola/title/Glance": 1,
+      "2023-04/posts/xiaomi/title/Glance": 1,
+      "2023-04/posts/androidapps/title/Unity Aura": 1,
+      "2024-04/posts/xiaomi/title/Glance": 1,
+      "2025-04/posts/motorola/title/Glance": 1,
+      "2026-04/posts/motorola/title/Glance": 1,
+      "2026-04/posts/xiaomi/title/Glance": 1,
+      "2022-05/posts/xiaomi/title/Glance": 1,
+      "2024-12/posts/xiaomi/title/Glance": 1
     },
     "saturated": [
       "2022-01/posts/xiaomi/title/Glance",
@@ -741,10 +759,47 @@
       "2026-11/posts/motorola/title/Glance",
       "2026-11/posts/xiaomi/title/Glance"
     ],
-    "errors": [],
+    "errors": [
+      "2022-02/posts/xiaomi/title/Glance: HTTP 500",
+      "2023-02/posts/xiaomi/title/Glance: HTTP 500",
+      "2024-02/posts/xiaomi/title/Glance: HTTP 500",
+      "2024-02/posts/androidapps/title/Unity Aura: HTTP 500",
+      "2025-02/posts/motorola/title/Glance: HTTP 500",
+      "2025-02/posts/xiaomi/title/Glance: HTTP 500",
+      "2025-02/posts/androidapps/title/Unity Aura: HTTP 500",
+      "2022-03/posts/xiaomi/title/Glance: HTTP 500",
+      "2025-03/posts/motorola/title/Glance: HTTP 500",
+      "2026-03/posts/motorola/title/Glance: HTTP 500",
+      "2023-04/posts/xiaomi/title/Glance: HTTP 500",
+      "2023-04/posts/androidapps/title/Unity Aura: HTTP 500",
+      "2024-04/posts/xiaomi/title/Glance: HTTP 500",
+      "2025-04/posts/motorola/title/Glance: HTTP 500",
+      "2026-04/posts/motorola/title/Glance: HTTP 500",
+      "2026-04/posts/xiaomi/title/Glance: HTTP 500",
+      "2022-05/posts/xiaomi/title/Glance: HTTP 500",
+      "2024-12/posts/xiaomi/title/Glance: HTTP 500",
+      "2023-05/posts/motorola/title/Glance: HTTP 500",
+      "2024-05/posts/xiaomi/title/Glance: HTTP 500"
+    ],
     "note": "Completed windows exhausted their available query pages. The archive may be incomplete; date pagination may miss same-second posts."
   },
   "items": [
+    {
+      "id": "bsky:at://did:plc:gdn6bjh6rxia3urhanfd4i4q/app.bsky.feed.post/3n56vw3ij7j23",
+      "source": "Bluesky",
+      "brand": "Industry",
+      "kind": "reaction",
+      "published_at": "2026-12-21T16:01:22Z",
+      "first_seen": "2026-12-22T03:57:54Z",
+      "title": "You can block ads on Android without root. Private DNS covers the whole phone in a minute, Brave or Firefox with uBlock Origin cleans up websites, and DNSNet filters apps…",
+      "excerpt": "You can block ads on Android without root. Private DNS covers the whole phone in a minute, Brave or Firefox with uBlock Origin cleans up websites, and DNSNet filters apps and games. Learn how to stop home screen pop-ups, lock screen ads and notification spam, plus what YouTube ads need.",
+      "url": "https://bsky.app/profile/did:plc:gdn6bjh6rxia3urhanfd4i4q/post/3n56vw3ij7j23",
+      "sentiment": "negative",
+      "score": -0.494,
+      "topic": "広告への不満",
+      "reason": "不満・問題を表す表現が見られます",
+      "classifier": "v5-vader-rules"
+    },
     {
       "id": "bsky:at://did:plc:ubzuhdxjwwjizqwbsc36pdtk/app.bsky.feed.post/3n54v2sc5as2x",
       "source": "Bluesky",
@@ -1298,24 +1353,6 @@
       "sentiment": "neutral",
       "score": 0.691,
       "topic": "広告への不満",
-      "reason": "肯定的な表現が対象サービスへの評価とは確認できません",
-      "classifier": "v5-vader-rules",
-      "community": "r/motorola",
-      "via": "Arctic Shift"
-    },
-    {
-      "id": "reddit:c:19tvvp2ubhkqt",
-      "source": "Reddit",
-      "brand": "Glance",
-      "kind": "reaction",
-      "published_at": "2026-12-09T23:32:56Z",
-      "first_seen": "2026-12-21T02:17:29Z",
-      "title": "...and the problem with Glance enabling itself again? How do you solve that? You've posted the thing everyone already knew because it's the canned response to every revie…",
-      "excerpt": "...and the problem with Glance enabling itself again? How do you solve that? You've posted the thing everyone already knew because it's the canned response to every review on their play store page. You've plumb forgotten the helpful bit, which is going to be especially frustrating in about a month when I'm again search…",
-      "url": "https://www.reddit.com/r/motorola/comments/1yguydt/_/19tvvp2ubhkqt/",
-      "sentiment": "neutral",
-      "score": 0.266,
-      "topic": "その他",
       "reason": "肯定的な表現が対象サービスへの評価とは確認できません",
       "classifier": "v5-vader-rules",
       "community": "r/motorola",
@@ -17058,6 +17095,11 @@
       "date": "2026-12-21",
       "new_reactions": 4,
       "new_news": 0
+    },
+    {
+      "date": "2026-12-22",
+      "new_reactions": 1,
+      "new_news": 0
     }
   ],
   "runs": [
@@ -17694,6 +17736,22 @@
         "posts r/xiaomi: keyword timeout; recent-only fallback",
         "posts r/realme: keyword timeout; recent-only fallback",
         "comments r/xiaomi: keyword timeout; recent-only fallback"
+      ]
+    },
+    {
+      "at": "2026-12-22T03:57:54Z",
+      "sources_ok": 13,
+      "sources_total": 21,
+      "new": 1,
+      "errors": [
+        "Reddit posts r/motorola: HTTP 500",
+        "Reddit posts r/xiaomi: HTTP 500",
+        "Reddit posts r/realme: HTTP 500",
+        "Reddit comments r/motorola: HTTP 500",
+        "Reddit comments r/xiaomi: HTTP 500",
+        "Reddit comments r/realme: HTTP 500",
+        "Reddit comments r/AndroidQuestions: HTTP 500",
+        "Reddit comments r/androidapps: HTTP 500"
       ]
     }
   ]
