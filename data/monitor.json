@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T03:12:08Z",
+  "updated_at": "2026-12-26T03:06:25Z",
   "backfill": {
     "start": "2022-01",
-    "last_attempt": "2026-12-25T03:12:51Z",
+    "last_attempt": "2026-12-26T03:07:03Z",
     "total_windows": 300,
     "completed_windows": 211,
     "completed": [
@@ -626,28 +626,28 @@
       "2026-10/posts/motorola/title/Glance": 2,
       "2026-10/comments/motorola/body/Glance": 2,
       "2022-11/posts/motorola/title/Glance": 2,
-      "2023-11/posts/motorola/title/Glance": 1,
-      "2023-11/posts/xiaomi/title/Glance": 1,
-      "2024-11/posts/xiaomi/title/Glance": 1,
+      "2023-11/posts/motorola/title/Glance": 2,
+      "2023-11/posts/xiaomi/title/Glance": 2,
+      "2024-11/posts/xiaomi/title/Glance": 2,
       "2022-11/posts/xiaomi/title/Glance": 2,
       "2022-11/posts/androidapps/title/Unity Aura": 2,
-      "2024-11/posts/motorola/title/Glance": 1,
-      "2024-11/posts/androidapps/title/Unity Aura": 1,
-      "2025-11/posts/motorola/title/Glance": 1,
-      "2026-11/posts/motorola/title/Glance": 1,
-      "2026-11/posts/xiaomi/title/Glance": 1,
-      "2026-11/posts/androidapps/title/Unity Aura": 1,
-      "2022-12/posts/motorola/title/Glance": 1,
-      "2022-12/posts/androidapps/title/Unity Aura": 1,
-      "2023-12/posts/motorola/title/Glance": 1,
-      "2023-12/posts/xiaomi/title/Glance": 1,
-      "2023-12/posts/androidapps/title/Unity Aura": 1,
-      "2024-12/posts/motorola/title/Glance": 1,
+      "2024-11/posts/motorola/title/Glance": 2,
+      "2024-11/posts/androidapps/title/Unity Aura": 2,
+      "2025-11/posts/motorola/title/Glance": 2,
+      "2026-11/posts/motorola/title/Glance": 2,
+      "2026-11/posts/xiaomi/title/Glance": 2,
+      "2026-11/posts/androidapps/title/Unity Aura": 2,
+      "2022-12/posts/motorola/title/Glance": 2,
+      "2022-12/posts/androidapps/title/Unity Aura": 2,
+      "2023-12/posts/motorola/title/Glance": 2,
+      "2023-12/posts/xiaomi/title/Glance": 2,
+      "2023-12/posts/androidapps/title/Unity Aura": 2,
+      "2024-12/posts/motorola/title/Glance": 2,
       "2025-12/posts/androidapps/title/Unity Aura": 1,
-      "2025-11/posts/xiaomi/title/Glance": 1,
-      "2025-11/posts/androidapps/title/Unity Aura": 1,
-      "2024-12/posts/androidapps/title/Unity Aura": 1,
-      "2025-12/posts/xiaomi/title/Glance": 1,
+      "2025-11/posts/xiaomi/title/Glance": 2,
+      "2025-11/posts/androidapps/title/Unity Aura": 2,
+      "2024-12/posts/androidapps/title/Unity Aura": 2,
+      "2025-12/posts/xiaomi/title/Glance": 2,
       "2023-03/posts/xiaomi/title/Glance": 2,
       "2022-02/posts/xiaomi/title/Glance": 2,
       "2023-02/posts/xiaomi/title/Glance": 2,
@@ -666,7 +666,7 @@
       "2026-04/posts/motorola/title/Glance": 2,
       "2026-04/posts/xiaomi/title/Glance": 2,
       "2022-05/posts/xiaomi/title/Glance": 2,
-      "2024-12/posts/xiaomi/title/Glance": 1
+      "2024-12/posts/xiaomi/title/Glance": 2
     },
     "saturated": [
       "2022-01/posts/xiaomi/title/Glance",
@@ -760,26 +760,26 @@
       "2026-11/posts/xiaomi/title/Glance"
     ],
     "errors": [
-      "2022-09/posts/motorola/title/Glance: HTTP 301",
-      "2022-09/posts/xiaomi/title/Glance: HTTP 301",
-      "2024-09/posts/androidapps/title/Unity Aura: HTTP 301",
-      "2025-09/posts/motorola/title/Glance: HTTP 500",
-      "2025-09/posts/androidapps/title/Unity Aura: HTTP 500",
-      "2026-09/posts/xiaomi/title/Glance: HTTP 301",
-      "2022-10/posts/motorola/title/Glance: HTTP 500",
-      "2022-10/posts/androidapps/title/Unity Aura: HTTP 500",
-      "2023-10/posts/motorola/title/Glance: HTTP 500",
-      "2024-10/posts/motorola/title/Glance: HTTP 301",
-      "2024-10/posts/xiaomi/title/Glance: HTTP 500",
-      "2024-10/posts/androidapps/title/Unity Aura: HTTP 301",
-      "2025-10/comments/motorola/body/Glance: HTTP 301",
-      "2025-10/posts/xiaomi/title/Glance: HTTP 500",
-      "2025-10/posts/androidapps/title/Unity Aura: HTTP 301",
-      "2026-10/posts/motorola/title/Glance: HTTP 500",
-      "2026-10/comments/motorola/body/Glance: HTTP 500",
-      "2022-11/posts/motorola/title/Glance: HTTP 500",
-      "2022-11/posts/xiaomi/title/Glance: HTTP 500",
-      "2022-11/posts/androidapps/title/Unity Aura: HTTP 301"
+      "2023-11/posts/motorola/title/Glance: HTTP 500",
+      "2023-11/posts/xiaomi/title/Glance: HTTP 301",
+      "2024-11/posts/motorola/title/Glance: HTTP 301",
+      "2024-11/posts/xiaomi/title/Glance: HTTP 301",
+      "2024-11/posts/androidapps/title/Unity Aura: HTTP 301",
+      "2025-11/posts/motorola/title/Glance: HTTP 301",
+      "2025-11/posts/xiaomi/title/Glance: HTTP 301",
+      "2025-11/posts/androidapps/title/Unity Aura: HTTP 301",
+      "2026-11/posts/motorola/title/Glance: HTTP 500",
+      "2026-11/posts/xiaomi/title/Glance: HTTP 500",
+      "2026-11/posts/androidapps/title/Unity Aura: HTTP 301",
+      "2022-12/posts/motorola/title/Glance: HTTP 500",
+      "2022-12/posts/androidapps/title/Unity Aura: HTTP 500",
+      "2023-12/posts/motorola/title/Glance: HTTP 500",
+      "2023-12/posts/xiaomi/title/Glance: HTTP 500",
+      "2023-12/posts/androidapps/title/Unity Aura: HTTP 500",
+      "2024-12/posts/motorola/title/Glance: HTTP 301",
+      "2024-12/posts/xiaomi/title/Glance: HTTP 500",
+      "2024-12/posts/androidapps/title/Unity Aura: HTTP 301",
+      "2025-12/posts/xiaomi/title/Glance: HTTP 301"
     ],
     "note": "Completed windows exhausted their available query pages. The archive may be incomplete; date pagination may miss same-second posts."
   },
@@ -17163,6 +17163,11 @@
       "date": "2026-12-25",
       "new_reactions": 1,
       "new_news": 0
+    },
+    {
+      "date": "2026-12-26",
+      "new_reactions": 0,
+      "new_news": 0
     }
   ],
   "runs": [
@@ -17864,6 +17869,22 @@
         "Reddit comments r/realme: HTTP 301",
         "Reddit comments r/AndroidQuestions: HTTP 500",
         "Reddit comments r/androidapps: HTTP 301"
+      ]
+    },
+    {
+      "at": "2026-12-26T03:06:25Z",
+      "sources_ok": 13,
+      "sources_total": 21,
+      "new": 0,
+      "errors": [
+        "Reddit posts r/motorola: HTTP 301",
+        "Reddit posts r/xiaomi: HTTP 301",
+        "Reddit posts r/realme: HTTP 500",
+        "Reddit comments r/motorola: HTTP 301",
+        "Reddit comments r/xiaomi: HTTP 301",
+        "Reddit comments r/realme: HTTP 301",
+        "Reddit comments r/AndroidQuestions: HTTP 301",
+        "Reddit comments r/androidapps: HTTP 500"
       ]
     }
   ]
